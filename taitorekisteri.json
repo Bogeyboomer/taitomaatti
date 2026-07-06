@@ -4,7 +4,7 @@
       "name": "suomi-sisalto",
       "created": "2026-04-13",
       "updated": "2026-04-19",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 340,
       "has_details_file": false,
@@ -21,6 +21,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 71 pv vanha → warning. Tiedosto OK (3040 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 78 pv vanha → warning. Tiedosto OK (3040 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -52,7 +56,7 @@
       "name": "data-analyysi",
       "created": "2026-04-13",
       "updated": "2026-06-15",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "current",
       "word_count": 506,
       "has_details_file": false,
@@ -68,11 +72,15 @@
         },
         {
           "date": "2026-06-22",
-          "change": "Auditointi: 7 pv vanha → current. Tiedosto OK (4436 B)."
+          "change": "Auditointi: 7 pv vanha → current. Tiedosto OK (4436 B). Ei muutoksia."
         },
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 14 pv vanha → current. Tiedosto OK (4436 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 21 pv vanha → current. Tiedosto OK (4436 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -111,7 +119,7 @@
       "name": "tutkimus-synteesi",
       "created": "2026-04-13",
       "updated": "2026-06-15",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "current",
       "word_count": 479,
       "has_details_file": false,
@@ -127,11 +135,15 @@
         },
         {
           "date": "2026-06-22",
-          "change": "Auditointi: 7 pv vanha → current. Tiedosto OK (4472 B)."
+          "change": "Auditointi: 7 pv vanha → current. Tiedosto OK (4472 B). Ei muutoksia."
         },
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 14 pv vanha → current. Tiedosto OK (4472 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 21 pv vanha → current. Tiedosto OK (4472 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -171,7 +183,7 @@
       "name": "api-testaus",
       "created": "2026-04-13",
       "updated": "2026-04-19",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 450,
       "has_details_file": false,
@@ -188,6 +200,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 71 pv vanha → warning. Tiedosto OK (4110 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 78 pv vanha → warning. Tiedosto OK (4110 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -222,7 +238,7 @@
       "name": "era-automaatio",
       "created": "2026-04-13",
       "updated": "2026-04-19",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 380,
       "has_details_file": false,
@@ -239,6 +255,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 71 pv vanha → warning. Tiedosto OK (3463 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 78 pv vanha → warning. Tiedosto OK (3463 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -270,7 +290,7 @@
       "name": "managed-agents",
       "created": "2026-04-17",
       "updated": "2026-04-19",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 430,
       "has_details_file": false,
@@ -287,6 +307,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 71 pv vanha → warning. Tiedosto OK (3885 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 78 pv vanha → warning. Tiedosto OK (3885 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -319,7 +343,7 @@
       "name": "konteksti-insinoorointi",
       "created": "2026-04-17",
       "updated": "2026-04-19",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 460,
       "has_details_file": false,
@@ -336,6 +360,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 71 pv vanha → warning. Tiedosto OK (4038 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 78 pv vanha → warning. Tiedosto OK (4038 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -367,7 +395,7 @@
       "name": "pwa-kehitys",
       "created": "2026-04-17",
       "updated": "2026-04-19",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 420,
       "has_details_file": true,
@@ -384,6 +412,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 71 pv vanha → warning. Tiedosto OK (3615 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 78 pv vanha → warning. Tiedosto OK (3615 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -418,7 +450,7 @@
       "name": "ultraplan",
       "created": "2026-04-18",
       "updated": "2026-04-18",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 370,
       "has_details_file": false,
@@ -431,6 +463,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 72 pv vanha → warning. Tiedosto OK (2464 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 79 pv vanha → warning. Tiedosto OK (2464 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -463,7 +499,7 @@
       "name": "react-tila-hallinta",
       "created": "2026-04-18",
       "updated": "2026-04-18",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 340,
       "has_details_file": false,
@@ -476,6 +512,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 72 pv vanha → warning. Tiedosto OK (2533 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 79 pv vanha → warning. Tiedosto OK (2533 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -512,7 +552,7 @@
       "name": "supabase-integraatio",
       "created": "2026-04-18",
       "updated": "2026-04-18",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 480,
       "has_details_file": false,
@@ -525,6 +565,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 72 pv vanha → warning. Tiedosto OK (3274 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 79 pv vanha → warning. Tiedosto OK (3274 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -563,7 +607,7 @@
       "name": "typescript-siirtymä",
       "created": "2026-04-18",
       "updated": "2026-04-18",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 450,
       "has_details_file": false,
@@ -576,6 +620,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 72 pv vanha → warning. Tiedosto OK (3163 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 79 pv vanha → warning. Tiedosto OK (3163 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -613,7 +661,7 @@
       "name": "react-testaus",
       "created": "2026-04-18",
       "updated": "2026-04-24",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 445,
       "has_details_file": false,
@@ -630,6 +678,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 66 pv vanha → warning (muuttui current→warning). Tiedosto OK (4366 B). Ei sisältömuutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 73 pv vanha → warning. Tiedosto OK (4366 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -666,7 +718,7 @@
       "name": "git-tyonkulut",
       "created": "2026-04-18",
       "updated": "2026-04-18",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 480,
       "has_details_file": false,
@@ -679,6 +731,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 72 pv vanha → warning. Tiedosto OK (3922 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 79 pv vanha → warning. Tiedosto OK (3922 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -715,7 +771,7 @@
       "name": "lomake-validointi",
       "created": "2026-04-18",
       "updated": "2026-04-18",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 450,
       "has_details_file": false,
@@ -728,6 +784,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 72 pv vanha → warning. Tiedosto OK (4169 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 79 pv vanha → warning. Tiedosto OK (4169 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -764,7 +824,7 @@
       "name": "react-deploy",
       "created": "2026-04-18",
       "updated": "2026-04-18",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 470,
       "has_details_file": false,
@@ -777,6 +837,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 72 pv vanha → warning. Tiedosto OK (4342 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 79 pv vanha → warning. Tiedosto OK (4342 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -815,7 +879,7 @@
       "name": "claude-routines",
       "created": "2026-04-19",
       "updated": "2026-04-19",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 440,
       "has_details_file": false,
@@ -828,6 +892,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 71 pv vanha → warning. Tiedosto OK (3979 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 78 pv vanha → warning. Tiedosto OK (3979 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -863,7 +931,7 @@
       "name": "claude-code-desktop",
       "created": "2026-04-19",
       "updated": "2026-04-19",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 430,
       "has_details_file": false,
@@ -876,6 +944,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 71 pv vanha → warning. Tiedosto OK (4182 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 78 pv vanha → warning. Tiedosto OK (4182 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -907,7 +979,7 @@
       "name": "shadcn-ui",
       "created": "2026-04-19",
       "updated": "2026-04-19",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 470,
       "has_details_file": false,
@@ -920,6 +992,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 71 pv vanha → warning. Tiedosto OK (4284 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 78 pv vanha → warning. Tiedosto OK (4284 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -958,7 +1034,7 @@
       "name": "react-compiler",
       "created": "2026-04-19",
       "updated": "2026-04-19",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 440,
       "has_details_file": false,
@@ -971,6 +1047,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 71 pv vanha → warning. Tiedosto OK (4437 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 78 pv vanha → warning. Tiedosto OK (4437 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -1006,7 +1086,7 @@
       "name": "tanstack-ekosysteemi",
       "created": "2026-04-19",
       "updated": "2026-04-19",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 450,
       "has_details_file": false,
@@ -1019,6 +1099,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 71 pv vanha → warning. Tiedosto OK (4456 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 78 pv vanha → warning. Tiedosto OK (4456 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -1057,7 +1141,7 @@
       "name": "vite-paivitys",
       "created": "2026-04-24",
       "updated": "2026-04-24",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 390,
       "has_details_file": false,
@@ -1070,6 +1154,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 66 pv vanha → warning (muuttui current→warning). Tiedosto OK (3686 B). Ei sisältömuutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 73 pv vanha → warning. Tiedosto OK (3686 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -1108,7 +1196,7 @@
       "name": "animaatiot-ja-siirtymät",
       "created": "2026-04-20",
       "updated": "2026-04-20",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 410,
       "has_details_file": false,
@@ -1121,6 +1209,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 70 pv vanha → warning. Tiedosto OK (3644 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 77 pv vanha → warning. Tiedosto OK (3644 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -1157,7 +1249,7 @@
       "name": "virhekasittely-tuotanto",
       "created": "2026-04-20",
       "updated": "2026-04-20",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 420,
       "has_details_file": false,
@@ -1170,6 +1262,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 70 pv vanha → warning. Tiedosto OK (4008 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 77 pv vanha → warning. Tiedosto OK (4008 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -1208,7 +1304,7 @@
       "name": "liiketoiminta-analytiikka",
       "created": "2026-04-20",
       "updated": "2026-04-20",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 430,
       "has_details_file": false,
@@ -1221,6 +1317,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 70 pv vanha → warning. Tiedosto OK (4118 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 77 pv vanha → warning. Tiedosto OK (4118 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -1258,7 +1358,7 @@
       "name": "react-native-expo",
       "created": "2026-04-20",
       "updated": "2026-04-20",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "warning",
       "word_count": 440,
       "has_details_file": false,
@@ -1271,6 +1371,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 70 pv vanha → warning. Tiedosto OK (4039 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 77 pv vanha → warning. Tiedosto OK (4039 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -1309,7 +1413,7 @@
       "name": "toimiala-ai-skannaus",
       "created": "2026-06-15",
       "updated": "2026-06-15",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "current",
       "word_count": 355,
       "has_details_file": false,
@@ -1326,6 +1430,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 14 pv vanha → current. Tiedosto OK (3259 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 21 pv vanha → current. Tiedosto OK (3259 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -1362,7 +1470,7 @@
       "name": "ai-persona-rakentaminen",
       "created": "2026-06-15",
       "updated": "2026-06-15",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "current",
       "word_count": 390,
       "has_details_file": false,
@@ -1379,6 +1487,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 14 pv vanha → current. Tiedosto OK (3635 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 21 pv vanha → current. Tiedosto OK (3635 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -1415,7 +1527,7 @@
       "name": "monikielisyys-react",
       "created": "2026-06-22",
       "updated": "2026-06-22",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "current",
       "word_count": 418,
       "has_details_file": false,
@@ -1428,6 +1540,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 7 pv vanha → current. Tiedosto OK (3759 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 14 pv vanha → current. Tiedosto OK (3759 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -1466,7 +1582,7 @@
       "name": "kalenteri-tapahtumahallinta",
       "created": "2026-06-22",
       "updated": "2026-06-22",
-      "last_audit": "2026-06-29",
+      "last_audit": "2026-07-06",
       "audit_status": "current",
       "word_count": 467,
       "has_details_file": false,
@@ -1479,6 +1595,10 @@
         {
           "date": "2026-06-29",
           "change": "Auditointi 2026-06-29: 7 pv vanha → current. Tiedosto OK (4206 B). Ei muutoksia."
+        },
+        {
+          "date": "2026-07-06",
+          "change": "Auditointi 2026-07-06: 14 pv vanha → current. Tiedosto OK (4206 B). Ei muutoksia."
         }
       ],
       "status": "active",
@@ -1513,6 +1633,53 @@
         "date-fns"
       ],
       "path": "generated-skills/kalenteri-tapahtumahallinta/"
+    },
+    {
+      "name": "e2e-testaus-playwright",
+      "created": "2026-07-06",
+      "updated": "2026-07-06",
+      "last_audit": "2026-07-06",
+      "audit_status": "current",
+      "word_count": 420,
+      "has_details_file": false,
+      "backup_exists": false,
+      "changelog": [
+        {
+          "date": "2026-07-06",
+          "change": "Luotu — rekisterissä tunnistettu puutuva taito (e2e-testaus, matala prioriteetti 2026-04-18). Pukkari-projekti kasvanut riittävän monimutkaiseksi E2E-testauksen tarpeelle. Playwright 1.58.x, Supabase storageState, GitHub Actions CI."
+        }
+      ],
+      "status": "active",
+      "sources": [
+        "https://playwright.dev/docs/best-practices",
+        "https://playwright.dev/docs/auth",
+        "https://mokkapps.de/blog/login-at-supabase-via-rest-api-in-playwright-e2e-test"
+      ],
+      "category": "testaus",
+      "description_fi": "React+Vite+Supabase E2E-testaus Playwrightilla — kirjautuminen storageStatella, fixtures, GitHub Actions CI",
+      "description_en": "E2E testing for React+Vite+Supabase with Playwright — auth storageState, fixtures, GitHub Actions CI",
+      "trigger_phrases": [
+        "playwright",
+        "e2e test",
+        "end-to-end",
+        "selaintesti",
+        "integraatiotesti",
+        "testaa koko virta",
+        "playwright install",
+        "E2E"
+      ],
+      "related_skills": [
+        "react-testaus",
+        "api-testaus",
+        "supabase-integraatio",
+        "git-tyonkulut"
+      ],
+      "external_tools": [
+        "Playwright 1.58",
+        "Chromium",
+        "Supabase CLI"
+      ],
+      "path": "generated-skills/e2e-testaus-playwright/"
     }
   ],
   "meta_skill": {
@@ -1521,7 +1688,7 @@
     "description": "Meta-taito joka luo ja hallinnoi muita taitoja automaattisesti",
     "word_count": 460,
     "has_details_file": true,
-    "last_audit": "2026-06-29",
+    "last_audit": "2026-07-06",
     "audit_status": "current",
     "changelog": [
       {
@@ -1538,21 +1705,21 @@
     "frontend-kehitys": 11,
     "claude-code": 3,
     "devops": 3,
-    "testaus": 2,
+    "testaus": 3,
     "ai-kehitys": 3,
     "backend": 1,
     "automaatio": 1,
     "tutkimus": 1,
     "data-ja-analytiikka": 1,
     "kieli-ja-sisalto": 1,
-    "liiketoiminta": 2,
+    "liiketoiminta": 3,
     "mobiili": 1,
-    "total": 30,
-    "last_calculated": "2026-06-29",
-    "imbalance_warning": "frontend-kehitys 37% (11/30) — alle 40% kynnyksen, OK"
+    "total": 31,
+    "last_calculated": "2026-07-06",
+    "imbalance_warning": "frontend-kehitys 35% (11/31) — alle 40% kynnyksen, OK"
   },
-  "last_scan": "2026-06-29",
-  "last_audit": "2026-06-29",
+  "last_scan": "2026-07-06",
+  "last_audit": "2026-07-06",
   "existing_skills_analyzed": [
     "algorithmic-art",
     "brainstorming",
@@ -1601,14 +1768,7 @@
     "webapp-testing",
     "xlsx"
   ],
-  "identified_gaps": [
-    {
-      "name": "e2e-testaus",
-      "priority": "matala",
-      "reason": "Playwright — luodaan vasta kun routing + backend paikoillaan",
-      "identified": "2026-04-18"
-    }
-  ],
+  "identified_gaps": [],
   "resolved_gaps": [
     {
       "name": "react-router",
@@ -1669,13 +1829,19 @@
       "resolved_by": "kalenteri-tapahtumahallinta",
       "resolved": "2026-06-22",
       "note": "Pukkari sisälsi laajan tapahtumaeditorin eri tapahtumatyypeillä ja ehdollisilla kentillä"
+    },
+    {
+      "name": "e2e-testaus",
+      "resolved_by": "e2e-testaus-playwright",
+      "resolved": "2026-07-06",
+      "note": "Tunnistettu aukko 2026-04-18 (matala prioriteetti). Pukkari kasvanut riittävän monimutkaiseksi — Playwright 1.58 + Supabase auth + GitHub Actions CI"
     }
   ],
   "next_actions": [
-    "Seuraava auditointi: 2026-08-28 (60 pv kuluttua)",
-    "24 taitoa warning-tilassa (66-72 pv) — vanhenevat yli 120 pv:n rajan lokakuun lopussa, päivitä elokuussa",
-    "Päivitä sessioanalyysi.json uusilla sessioilla ennen seuraavaa ajoa — nykyinen data vain huhtikuuhun 2026 asti",
-    "Seuraa: e2e-testaus (Playwright) — matala prioriteetti, harkitaan kun Pukkari-backend valmis",
-    "Seuraa: WordPress/WooCommerce — vain yksi sessio (Templates), ei vielä riittävää toistoa"
+    "Seuraava auditointi: 2026-09-04 (60 pv kuluttua)",
+    "24 taitoa warning-tilassa (73-79 pv) — vanhenevat yli 120 pv:n rajan syyskuun lopussa, päivitä elokuussa",
+    "KRIITTINEN: Päivitä sessioanalyysi.json uusilla sessioilla — nykyinen data vain huhtikuuhun 2026 asti, 2+ kk puuttuu",
+    "Seuraa: WordPress/WooCommerce — vain yksi sessio (Templates, keskeytetty), ei vielä riittävää toistoa",
+    "Harkitse: supabase-rls-politiikat — jos Pukkari-backend etenee tuotantoon, RLS-syvennys voi olla tarpeellinen"
   ]
 }
