@@ -1,6 +1,6 @@
 ---
 name: shadcn-ui
-description: "shadcn/ui — Radix + Tailwind + TypeScript copy-paste komponentit React 2026. Käytä: shadcn, komponenttikirjasto, UI-kirjasto, button component, dialog, component library, Radix, design system React."
+description: "shadcn/ui — Radix + Tailwind v4 + TypeScript copy-paste komponentit React 2026. OKLCH-värit, data-slot, Sonner. Käytä: shadcn, komponenttikirjasto, UI-kirjasto, button component, dialog, component library, Radix, design system React."
 ---
 
 # shadcn/ui — 2026 React-komponenttikirjasto
@@ -80,25 +80,48 @@ import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog"
 </Dialog>
 ```
 
-## Teema — CSS-muuttujat
+## Teema — OKLCH-muuttujat (Tailwind v4)
+
+Tailwind v4 käyttää OKLCH-väriavaruutta HSL:n sijaan. CSS-konfiguraatio siirtyi `tailwind.config.js`→`globals.css`.
 
 ```css
 /* src/index.css */
-@layer base {
-  :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
-    --primary: 221.2 83.2% 53.3%;
-    /* ... */
-  }
-  .dark {
-    --background: 222.2 84% 4.9%;
-    /* ... */
-  }
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: oklch(1 0 0);
+  --color-foreground: oklch(0.145 0 0);
+  --color-primary: oklch(0.205 0 0);
+  /* ... */
+}
+
+.dark {
+  --color-background: oklch(0.145 0 0);
+  --color-foreground: oklch(0.985 0 0);
 }
 ```
 
 Vaihda teema lisäämällä `class="dark"` juureen.
+
+## Toast → Sonner (muutos 2026)
+
+`Toast`-komponentti on **deprecated** — käytä `Sonner`-kirjastoa:
+
+```bash
+npx shadcn@latest add sonner
+```
+
+```tsx
+import { Toaster } from '@/components/ui/sonner'
+import { toast } from 'sonner'
+
+// App.tsx:
+<Toaster />
+
+// Käyttö:
+toast.success('Tapahtuma tallennettu!')
+toast.error('Virhe tallennuksessa.')
+```
 
 ## Parhaat käytännöt
 
@@ -118,7 +141,7 @@ Vaihda teema lisäämällä `class="dark"` juureen.
 | `Card` | EventDetail, PlayerHome |
 | `Tabs` | StatsScreen |
 | `Sheet` | BottomNav → sivupaneeli |
-| `Toast` | Korvaa nykyinen Toast-komponentti |
+| `Sonner` | Korvaa Toast (deprecated 2026) — `npx shadcn@latest add sonner` |
 
 ## Yleisimmät virheet
 
