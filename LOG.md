@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 1b decision page (course) answered in part; phase 2 card proposed, waiting for yes.
-- Known: about 10k followers in total (user's estimate), views unknown, the user must not appear in the course (no face, no voice).
-- Waiting on the user: explicit yes or no to the course recommendation and the phase 2 card
-- Next step: on yes, worker builds course outline, sample lesson, sales page and post scripts as files; nothing is published
+- Open tasks: tuote-5k phase 2 running: course draft as files in work/tuote-5k/kurssi/ (outline, sample lesson, sales page, FAQ, 12 post scripts). Nothing published.
+- Known: about 10k followers in total, views unknown, the user must not appear in the course.
+- Waiting on the user: nothing until the draft is ready
+- Next step: worker A outline + sample lesson, then worker B sales page + FAQ + posts, checker, fix round
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-15  tuote-5k  DECISION
+What: Phase 2 approved: draft course as files only, budget 3 worker, 2 checker, 0 EUR. The user has NOT approved the course itself; he decides after seeing the draft.
+Why: User: "Kyllä, aloita vaihe 2" after saying he had not seen the course.
+Reversible: yes
 
 ### 2026-12-15  tuote-5k  DECISION
 What: User: about 10k followers, views unknown, user must not appear in the course. Course must be made with AI voice and visuals or text only.
