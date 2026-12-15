@@ -4,9 +4,9 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 1b running (self-serve product, no construction, no customer contact, agent run, 0 EUR, every outward action approved one by one).
-- Waiting on the user: nothing until the decision page
-- Next step: worker research (options + practicalities), checker, decision page
+- Open tasks: tuote-5k phase 1b done; decision page work/tuote-5k/paatos-1b.md waiting for user's decision.
+- Waiting on the user: decision on recommendation (Finnish self-study short video course, 149 EUR, FAQ-only support); follower counts and typical views; whether his face or voice may appear; whether to allow source hosts in network settings
+- Next step: if approved, task card for phase 2 (build course outline and sales page)
 
 ## Entries
 
@@ -18,6 +18,16 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-15  tuote-5k  STATUS
+What: Phase 1b done within budget (3 worker, 2 checker, 0 EUR). No option passed all constraints with verified sources. Recommended: Finnish self-study short video course, 149 EUR VAT 0, 34 sales/month, FAQ-only support.
+Why: Fewest sales needed, matches the user's content work. See work/tuote-5k/paatos-1b.md.
+Reversible: yes
+
+### 2026-12-15  tuote-5k  LESSON
+What: Worker briefs must state that answering customer messages is customer contact and must test every option against the money limit. The worker missed both until the checker flagged them. Network still blocks page fetches, so all phase 1b sources are search snippets.
+Why: Phase 1b checker reports.
+Reversible: yes
 
 ### 2026-12-15  tuote-5k  DECISION
 What: Phase 1b card approved: 3 options of self-serve products, decision page, checker recomputes all numbers. Budget 3 worker, 2 checker, 0 EUR. Money for tools and ads: 0 EUR. No standing approval: user approves every outward action one by one.
