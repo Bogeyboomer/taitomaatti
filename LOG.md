@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 1c running: step 1 options (work/tuote-5k/1c-vaihtoehdot.md). Course stopped and archived.
+- Open tasks: tuote-5k phase 1c done; decision page work/tuote-5k/paatos-1c.md waiting for the user: one hands-on step for a calendar test, or pause tuote-5k.
 - Known: about 10k followers in total, views unknown, the user must not appear in the course.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: on yes, 1c options step (worker), check, practicalities step, check, decision page.
+- Next step: user's answer to paatos-1c.md.
 
 ## Entries
 
@@ -19,6 +19,16 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-15  tuote-5k  STATUS
+What: Phase 1c done within budget (2 of 3 worker, 2 checker, 0 EUR). Options file PASS; practicalities file FAIL with 6 errors left unfixed and listed. Top 2: B printable year calendar PDF, F open data CSV pack. Recommendation: no build toward 5k; a 4 week calendar demand test only if the owner does one hands-on step (open Payhip, upload), else pause tuote-5k.
+Why: work/tuote-5k/paatos-1c.md, 1c-vaihtoehdot.check.md, 1c-kierros2.check.md.
+Reversible: yes
+
+### 2026-12-15  tuote-5k  LESSON
+What: Every sales channel is a third-party platform whose automation terms could not be read here, so a fully hands-off shop is not possible under current rules; at least one owner action is needed to open and fill a shop.
+Why: Phase 1c and phase 4 findings.
+Reversible: yes
 
 ### 2026-12-15  tuote-5k  DECISION
 What: Phase 1c card approved: budget 3 worker, 2 checker, 0 EUR. New constraint: product quality must be fully checkable by agents in this sandbox (no tools that forbid automation or block bots). Step 1 (options) started.
