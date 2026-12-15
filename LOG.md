@@ -4,9 +4,9 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k (product that reaches 5 000 EUR/month revenue, VAT 0, by 2027-06-15). Phase 1: research 3 options, decision page.
-- Waiting on the user: goals for RULES.md; how much money and own time per week he can put in
-- Next step: worker research, checker, then decision page to user
+- Open tasks: tuote-5k phase 1 done; decision page at work/tuote-5k/paatos.md waiting for user's decision.
+- Waiting on the user: decision on recommendation (quantity takeoff for Tekla/Revit, service first); employment contract side business / non-compete; own Tekla/Revit licence; time and money per week; goals for RULES.md
+- Next step: if approved, new task card for phase 2 (customer interviews and first pilot)
 
 ## Entries
 
@@ -18,6 +18,16 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-15  tuote-5k  STATUS
+What: Phase 1 done within budget (3 worker, 2 checker, 0 EUR). Both research files failed round 1 checks, were fixed once, not rechecked. Recommendation: Tekla/Revit quantity takeoff, sold as a service first.
+Why: Only option combining B2B pricing (17 to 34 customers) with the founder's own skills. See work/tuote-5k/paatos.md.
+Reversible: yes
+
+### 2026-12-15  tuote-5k  LESSON
+What: This environment blocks page fetches to most hosts (vero.fi, prh.fi, tekla.com, stripe.com etc.); worker and checker could only use search snippets, so authority facts stay unverified. Haiku worker made arithmetic inconsistencies between price lines and tables; ask the checker to recompute every table.
+Why: Checker reports round 1.
+Reversible: yes
 
 ### 2026-12-15  tuote-5k  DECISION
 What: Task card approved. Goal: one product that can reach 5 000 EUR/month revenue (VAT 0) by 2027-06-15. Done when: one page decision with 3 options compared and one recommended, numbers checked by checker. Budget: 3 worker, 2 checker, 0 EUR. Product does not have to be the voice companion.
