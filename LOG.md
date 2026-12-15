@@ -7,7 +7,7 @@ The lead keeps this section short and up to date. It is the first thing read at 
 - Open tasks: none running. tuote-5k phase 3 done (17 lessons as files, checked twice, 2 last fixes by lead not rechecked). Waiting on the user's decision on phase 4. Nothing published.
 - Known: about 10k followers in total, views unknown, the user must not appear in the course.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: phase 3 decision page (work/tuote-5k/paatos-3.md) to the user.
+- Next step: phase 4 card (tool tests) waiting for the user's yes; then network change prompt, then sign ups.
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-15  tuote-5k  DECISION
+What: User gave an email address for the free Canva and CapCut test accounts (address kept out of this repo on purpose). Read as yes to creating the two test accounts. Network change still needs its own approval prompt; phase 4 card proposed, waiting for yes.
+Why: User's answer to the phase 3 decision page.
+Reversible: yes, accounts can be deleted
 
 ### 2026-12-15  tuote-5k  STATUS
 What: Phase 3 done within budget (5 worker, 3 checker, 0 EUR). 16 lessons written; round 1 failed 8 of 16, round 2 fixed all but 2 items; lead fixed those 2 by hand (4.1 Tila line, 6.1 step order), not rechecked. Every tool and legal claim is still a search snippet, no step tried in the tools.
