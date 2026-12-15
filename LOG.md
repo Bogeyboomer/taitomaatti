@@ -4,9 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 1 done; decision page at work/tuote-5k/paatos.md waiting for user's decision.
-- Waiting on the user: decision on recommendation (quantity takeoff for Tekla/Revit, service first); employment contract side business / non-compete; own Tekla/Revit licence; time and money per week; goals for RULES.md
-- Next step: if approved, new task card for phase 2 (customer interviews and first pilot)
+- Open tasks: tuote-5k phase 1 recommendation REJECTED. Phase 1b task card proposed, waiting for yes.
+- Constraints from user: no construction industry, no customer contact by the user, product run fully by agents with the user only approving, company is assumed already founded.
+- Waiting on the user: yes to phase 1b card; money available for tools and ads; whether routine actions (support replies, scheduled posts) can get a standing approval
+- Next step: on yes, run worker research for self-serve digital products
 
 ## Entries
 
@@ -18,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-15  tuote-5k  DECISION
+What: User rejected the Tekla/Revit quantity takeoff recommendation. New constraints: no construction, no customer contact, fully agent run, user only approves, company assumed founded.
+Why: User's answer to the decision page.
+Reversible: yes
 
 ### 2026-12-15  tuote-5k  STATUS
 What: Phase 1 done within budget (3 worker, 2 checker, 0 EUR). Both research files failed round 1 checks, were fixed once, not rechecked. Recommendation: Tekla/Revit quantity takeoff, sold as a service first.
