@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 2 running: course draft as files in work/tuote-5k/kurssi/ (outline, sample lesson, sales page, FAQ, 12 post scripts). Nothing published.
+- Open tasks: tuote-5k phase 2 done; decision page work/tuote-5k/paatos-2.md waiting. Course draft in work/tuote-5k/kurssi/ (not approved, not published).
 - Known: about 10k followers in total, views unknown, the user must not appear in the course.
-- Waiting on the user: nothing until the draft is ready
-- Next step: worker A outline + sample lesson, then worker B sales page + FAQ + posts, checker, fix round
+- Waiting on the user: continue to phase 3 (allow network hosts + free Canva and CapCut test accounts so agents can test every step) or stop; seller contact details; delivery method; free posts from the seller account or not
+- Next step: depends on the user's decision
 
 ## Entries
 
@@ -19,6 +19,16 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-15  tuote-5k  STATUS
+What: Phase 2 done within budget (3 worker, 2 checker, 0 EUR). Course draft: 6 modules, 17 lessons, sample lesson, sales page, 15 FAQ, 12 posts. All five files failed round 1, fixed once, not rechecked. Recommendation: do not sell as is; continue only with network hosts allowed and free test accounts, else stop.
+Why: Lesson steps were written from search snippets and never tried in the tools. See work/tuote-5k/paatos-2.md.
+Reversible: yes
+
+### 2026-12-15  tuote-5k  LESSON
+What: Law requires seller name, address, email and a withdrawal route for consumer sales, so "no contact at all" is not possible. Free plans of ElevenLabs (no commercial licence), CapCut (only assets labeled Commercial Use) and Canva (limits) restrict business use. A how-to course cannot be verified without someone using the tools; this environment blocks the tool sites.
+Why: Phase 2 checker reports.
+Reversible: yes
 
 ### 2026-12-15  tuote-5k  DECISION
 What: Phase 2 approved: draft course as files only, budget 3 worker, 2 checker, 0 EUR. The user has NOT approved the course itself; he decides after seeing the draft.

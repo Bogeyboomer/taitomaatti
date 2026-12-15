@@ -1,11 +1,7 @@
 # Myyntisivun luonnos: Somevideo tekoälyn avulla: ideasta julkaisuun
 
 Päivätty: 2026-12-15
-Tila: luonnos. Ei julkaistu, ei myyty, kenellekään ei ole lähetetty.
-Pohja: kurssin runko, /home/user/taitomaatti/work/tuote-5k/kurssi/runko.md (lähde kaikelle sisällölle alla)
-Nimi: ehdotus runko.md:n mukaan. Työnimi "Lyhyet somevideot tekoälyllä" on edelleen käytössä, kunnes omistaja päättää.
-
-Huomio omistajalle: sivulla ei ole kasvoja, ääntä eikä omistajan nimeä. Kurssi on itseopiskelu. Siinä ei ole ohjausta, live-tapaamisia eikä vastauskanavaa. Tuki on UKK (ukk.md).
+Tila: luonnos. Ei julkaistu, ei myyty, kenellekään ei ole lähetetty. Korjattu kierros 2.
 
 ---
 
@@ -13,9 +9,7 @@ Huomio omistajalle: sivulla ei ole kasvoja, ääntä eikä omistajan nimeä. Kur
 
 Somevideo tekoälyn avulla: ideasta julkaisuun
 
-Alaotsikko: Itseopiskelukurssi, jossa teet yhden lyhyen pystyvideon alusta julkaisuun asti ilmaisilla työkaluilla.
-
-Lähde: runko.md, "Kurssin nimi" ja "Lupaus".
+Alaotsikko: Itseopiskelukurssi, jossa teet yhden lyhyen pystyvideon alusta julkaisuun asti. Kurssin voi käydä ilmaisilla versioilla työkaluista. Osa kaupallisesta käytöstä vaatii maksullisen version (ks. Sisältö ja Mitä kurssiin ei kuulu).
 
 ## Kenelle kurssi on
 
@@ -25,8 +19,6 @@ Lähde: runko.md, "Kurssin nimi" ja "Lupaus".
 
 Oletus: osaat käyttää älypuhelinta ja selainta. Aiempaa videoleikkauskokemusta ei tarvita.
 
-Lähde: runko.md, "Kohderyhmä".
-
 ## Kenelle kurssi ei ole
 
 - Jos haluat henkilökohtaista ohjausta, palautetta omasta videostasi tai vastauksia kysymyksiisi. Kurssilla ei ole niitä.
@@ -34,45 +26,42 @@ Lähde: runko.md, "Kohderyhmä".
 - Jos odotat kurssilta seuraajia, myyntiä tai tuloja. Kurssi ei lupaa niitä. Se opettaa tekemisen.
 - Jos tarvitset videoleikkauksen ammattitaitoa. Kurssi on aloittelijalle.
 
-Lähde: runko.md, "Lupaus" ja "Ei lupauksia". Kohta "palautetta" perustuu esimerkkitunti.md:hen, jonka mukaan kurssilla ei ole palautusta eikä arviointia.
-
 ## Mitä opit
 
 Kurssin jälkeen osaat:
 
 1. Suunnitella lyhyen somevideon ja valita kohdealustan (Reels, TikTok, YouTube Shorts tai LinkedIn-videopostaus).
-2. Tehdä videon ilmaisilla työkaluilla: tekstit, visuaalit ja leikkaus.
-3. Lisätä tekstitykset ja tarvittaessa tekoälyllä tuotetun äänen.
-4. Tarkistaa videon ennen julkaisua, myös vesileiman ja väitteiden osalta.
+2. Tehdä videon ilmaisilla versioilla työkaluista: tekstit, visuaalit ja leikkaus.
+3. Lisätä tekstitykset ja tarvittaessa tekoälyllä tuotetun äänen. Tekoälyääni liiketoimintavideossa vaatii maksullisen tason kaupallisella lisenssillä.
+4. Tarkistaa videon ennen julkaisua, myös vesileiman, käyttöoikeuksien ja väitteiden osalta.
 5. Julkaista videon neljälle alustalle ja kirjata julkaisun tiedot.
 
-Lähde: runko.md, "Lupaus" ja moduulien "osaat"-rivit.
-
-## Sisältö: 6 moduulia
-
-Kurssi on 6 moduulia. Oppitunnit on listattu alla runko.md:n mukaan.
+## Sisältö: 6 moduulia ja 17 oppituntia
 
 Moduuli 1: Alusta ja mitta. Ei ohjelmistoa, vain teksti ja selain.
 - 1.1 Neljä alustaa ja niiden pituusrajat
 - 1.2 Yhden viestin määrittely
 - 1.3 Ennen tuotantoa -tarkistuslista
 
-Moduuli 2: Ideasta käsikirjoitukseen. Teksti ja Canva (Magic Write).
+Moduuli 2: Ideasta käsikirjoitukseen. Teksti ja Canva Free (Magic Write, ei vahvistettu).
 - 2.1 Idean kolme lähdettä
 - 2.2 Hook ja rakenne
 - 2.3 Käsikirjoitus ja ääniversio
 
 Moduuli 3: Visuaalit Canvalla. Canva Free.
+Kaupallinen käyttö: ilmaista Canva-sisältöä saa käyttää kaupallisesti vain osana omaa alkuperäistä suunnittelua, ei erillisenä tuotteena. Kirjastomusiikkia ei käytetä maksetuissa mainoksissa.
 - 3.1 Pohjan valinta ja mitat
 - 3.2 Tekstit ja brändi
 - 3.3 Kuvat ja AI-kuvat
 
 Moduuli 4: Leikkaus CapCutilla. CapCut (ilmainen versio).
+Kaupallinen käyttö: käytä vain mallipohjia ja materiaaleja, joissa lukee "Commercial Use".
 - 4.1 Ensimmäinen 30 sekunnin leikkaus ja vienti
 - 4.2 Tekstitys ja tahdistus
 - 4.3 Vientiasetukset ja vesileima
 
-Moduuli 5: Ääni tekoälyllä. ElevenLabs (ilmainen taso). Ääni on valinnainen.
+Moduuli 5: Ääni tekoälyllä. ElevenLabs (ilmainen taso harjoitteluun). Ääni on valinnainen.
+Ilmaisella tasolla ei ole kaupallista lisenssiä. Tekoälyääni liiketoimintavideossa vaatii maksullisen tason kaupallisella lisenssillä.
 - 5.1 Käsikirjoituksen puhuminen tekoälyäänellä
 - 5.2 Äänen merkintä ja tekijänoikeus
 
@@ -81,88 +70,140 @@ Moduuli 6: Julkaisu ja tarkistus. Alustojen omat julkaisutyökalut.
 - 6.2 Väitteet ja lupaukset
 - 6.3 Mittaaminen ilman lupauksia
 
-Kurssin kieli on suomi. Työkalujen käyttöliittymät ovat englanniksi (no Finnish source found). Työkalujen tarkat vaiheet on merkitty luonnoksessa tarkistettavaksi (runko.md, moduulit 2 ja 4).
-
-Sisäinen huomio, ei myyntisivulle: runko.md sanoo kurssissa olevan "18 oppituntia", mutta sen oma lista sisältää 17 oppituntia (3+3+3+3+2+3). Tämä sivu luettelee 17. Omistajan tai runko.md:n täytyy ratkaista luku ennen julkaisua.
+Kurssin kieli on suomi. Työkalujen käyttöliittymät voivat olla englanniksi (no Finnish source found).
 
 ## Mitä kurssiin kuuluu
 
-- Kaikki 6 moduulia ja 17 oppituntia (ks. yllä).
-- Ohjeet tekstinä, kuvakuvauksina ja vaiheluetteloina.
-- Valinnaiset äänikäsikirjoitukset oppitunneilla, joissa niitä on (5.1 ja muut).
-- Tarkistuslistat, esimerkiksi 1.3 ja esimerkkitunnin tarkistuslista (esimerkkitunti.md).
-- Esimerkkitunti 4.1: ensimmäinen 30 sekunnin leikkaus ja vienti (esimerkkitunti.md).
-
-Lähde: runko.md ja esimerkkitunti.md.
+- Kaikki 6 moduulia ja 17 oppituntia.
+- Ohjeet tekstinä, kuvakuvauksina ja vaiheluetteloina. Kurssissa ei ole videoita.
+- Valinnaiset äänikäsikirjoitukset oppitunneilla, joissa niitä on (5.1 ja esimerkkitunti 4.1). Kurssi ei tuota ääntä itse.
+- Tarkistuslistat, esimerkiksi 1.3 ja esimerkkitunnin tarkistuslista.
+- Esimerkkitunti 4.1: ensimmäinen 30 sekunnin leikkaus ja vienti.
 
 ## Mitä kurssiin ei kuulu
 
 - Henkilökohtainen ohjaus.
 - Live-tapaamiset.
-- Vastauskanava. Tuki on UKK.
-- Palaute tai arviointi omasta videosta (esimerkkitunti.md).
-- Työkalujen maksut. Kurssi käyttää ilmaisia versioita, mutta työkalujen ehdot ja rajat ovat työkalun omistajan päätettävissä (runko.md, "Työkalut ja ilmaisen tason rajat"). Ilmaisen version kaupallista käyttöä ElevenLabsissa ei ole vahvistettu (unverified, runko.md, Avoimet kysymykset).
+- Ei tukikanavaa; peruutukset ja lakisääteiset yhteydenotot sähköpostilla [SÄHKÖPOSTI]. Tuki on UKK.
+- Palaute tai arviointi omasta videosta.
+- Työkalujen maksut ja lisenssit. Kurssi käy ilmaisilla versioilla, mutta työkalujen kaupallisen käytön ehdot ovat työkalun antajan ehtoja. Tarkista ne ennen julkaisua.
 - Kirjallisia takuita tuloksista, seuraajista tai myynnistä.
-
-Lähde: runko.md, "Mitä kurssi ei sisällä" ja "Ei lupauksia".
 
 ## Hinta
 
-- Hinta ilman alv:tä: 149,00 EUR.
-- Alv 25,5 %: 149,00 x 0,255 = 37,995, pyöristettynä 38,00 EUR.
-- Kuluttajahinta alv:n kanssa: 149,00 x 1,255 = 186,995, pyöristettynä 187,00 EUR. Tarkistus: 149,00 + 38,00 = 187,00 EUR.
-- Kuluttajalle näytetään verollinen hinta: 187,00 EUR (sisältää alv 25,5 %, 38,00 EUR).
+Kuluttajahinta: 187,00 € (sis. alv 25,5 %)
+Veroton hinta: 149,00 € + alv
 
-Lähteet: alv-kanta 25,5 % Verohallinnon uutinen "Mikä muuttuu verotuksessa vuonna 2026" (https://vero.fi/tietoa-verohallinnosta/uutishuone/uutiset/uutiset/2025/mik%C3%A4-muuttuu-verotuksessa-vuonna-2026/, hakutulos, katkelma, accessed 2026-12-15) ja Verohallinnon arvonlisäveroprosentit (https://vero.fi/yritykset-ja-yhteisot/verot-ja-maksut/arvonlisaverotus/arvonlisaveroprosentit/, hakutulos, accessed 2026-12-15). Sama luku on 1b-kaytannot.md:ssä, kohta 1.
+## Myyjän tiedot ja peruuttaminen
 
-Inference: sähköisen kurssin alv on 25,5 %. Lähde on Verohallinnon yleinen ohje sähköisistä palveluista (1b-kaytannot.md, kohta 1). Sivu ei avautunut, joten varmistus on kirjanpitäjältä ennen myyntiä (runko.md, "Hinta ja alv").
+OMISTAJAN PÄÄTÖS: yhteystiedot ja peruutussähköposti. Tämä osio julkaistaan vasta, kun kentät on täytetty.
 
-## Peruuttamisoikeus ja digitaalinen sisältö
+Myyjä: [YRITYKSEN NIMI]
+Y-tunnus: [Y-TUNNUS]
+Osoite: [OSOITE]
+Sähköposti: [SÄHKÖPOSTI]
 
-Saat peruuttaa ostoksen 14 päivän kuluessa sopimuksesta. Lähde: Minilex, digitaalisen sisällön peruuttamisaika (https://www.minilex.fi/node/107319, hakutulos, accessed 2026-12-15) ja 1b-kaytannot.md, kohta 5.
+Peruuttamisoikeus: saat peruuttaa ostoksen 14 päivän kuluessa sopimuksesta. Peruuta lähettämällä ilmoitus sähköpostilla osoitteeseen [SÄHKÖPOSTI]. Ilmoitus voi olla vapaamuotoinen. Kirjoita siihen, että peruutat kurssin, ja mikä on ostosi päivämäärä.
 
-Digitaalisen sisällön kohdalla on yksi ero. Jos kurssin pääsy alkaa heti ostoksen jälkeen, peruuttamisoikeus voi lakata vain, jos olet nimenomaisesti suostunut siihen ja hyväksynyt oikeuden menetyksen, ja myyjä on vahvistanut sen. Ilman näitä edellytyksiä peruuttamisoikeus säilyy. Lähde: Minilex (sama) ja 1b-kaytannot.md, kohta 5. Myyjän vahvistus on sähköposti tai vastaava kuitti.
+Peruutuksen jälkeen kurssin käyttö lopetetaan, eikä kurssin sisältöä saa antaa muille.
 
-Miten peruutus tehdään: kurssin sivulla on tämä kohta. Peruutusta varten tarvitaan osoite tai lomake, johon ilmoitus lähetetään. Tämä on ristiriidassa runko.md:n "ei vastauskanavaa" -rajauksen kanssa. Ks. Gaps.
+Pääsy heti ostoksen jälkeen: jos haluat pääsyn kurssiin heti, ostaessasi vahvistat kaksi asiaa:
+[ ] Suostun siihen, että kurssin pääsy alkaa heti, ennen 14 päivän peruuttamisajan päättymistä.
+[ ] Ymmärrän, että kun pääsy on alkanut ja myyjä on vahvistanut sen, menetän peruuttamisoikeuden kurssin sisältöön.
 
-Inference: ostoprosessissa on kaksi erillistä rastia. Ensimmäinen suostuu pääsyn alkamiseen heti. Toinen hyväksyy peruuttamisoikeuden menetyksen. Muoto on 1b-kaytannot.md:n kohdan 5 mukainen ehdotus, ei lakiteksti.
+Myyjä vahvistaa tilauksen ja pääsyn alkamisen sähköpostilla tai kuitilla. Ilman molempia vahvistuksia peruuttamisoikeus säilyy.
 
-Peruuttamisen seuraukset (Minilex, sama lähde): peruutuksen jälkeen kurssin käyttö lopetetaan, eikä sisältöä saa antaa muille.
-
-## Ostoehdot ja tiedot ennen ostoa
-
-Tähän kohtaan tulee ennen ostoa annettavat tiedot (kuluttajansuojalaki, EU:n kuluttajaoikeusdirektiivi). Lista on tarkistamatta (Gap, 1b-kaytannot.md, kohta 5). Sivulle tulee:
-
-- Kurssin sisältö (ylhäältä).
-- Hinta alv:n kanssa (ylhäältä).
-- Peruuttamisoikeus ja sen ehdot (yllä).
-- Että kurssi on itseopiskelua ilman ohjausta ja vastauskanavaa.
-- Tukikysymykset: ukk.md.
-- Ostoehtojen teksti ja tekijän yhteystiedot: päätettävä ennen julkaisua (1b-kaytannot.md, "Mitä omistajan pitää hyväksyä").
+Digitaalisen sisällön ehdot ovat voimassa vain, jos molemmat vahvistukset on tehty.
 
 ## UKK
 
 Kysymyksiin vastataan UKK-sivulla: [UKK-linkki, julkaisussa oma osoite]. Sisältö on tiedostossa /home/user/taitomaatti/work/tuote-5k/kurssi/ukk.md.
 
-## Kuluttajansuojan ja somen merkinnät
+---
+
+## SISÄISET HUOMIOT (ei julkaista)
+
+### Huomio omistajalle
+
+Sivulla ei ole kasvoja, ääntä eikä omistajan nimeä. Kurssi on itseopiskelua. Siinä ei ole ohjausta eikä live-tapaamisia. Tukikanavaa ei ole. Peruutukset ja lakisääteiset yhteydenotot tehdään sähköpostilla, koska kuluttajansuojan vaatimukset edellyttävät yhteystietoja ja peruutustapaa (ks. Lähteet ja Gaps).
+
+### Päätökset ennen julkaisua (omistaja)
+
+1. Myyjän nimi, Y-tunnus, osoite ja peruutussähköposti: [YRITYKSEN NIMI], [Y-TUNNUS], [OSOITE], [SÄHKÖPOSTI].
+2. Pääsyn toimitustapa ja kesto (UKK, kysymykset 1-2).
+3. Alv-kanta 25,5 % ja hinnan verollisuus: kirjanpitäjän vahvistus.
+4. Digitaalisen sisällön ehtojen teksti: lakimiehen tarkistus.
+5. Kurssin käyttöehdot (kopiointi, jakaminen, kaupallinen käyttö).
+
+### Hinnan laskelma
+
+- 149,00 x 0,255 = 37,995, pyöristettynä 38,00 €.
+- 149,00 x 1,255 = 186,995, pyöristettynä 187,00 €. Tarkistus: 149,00 + 38,00 = 187,00.
+- Kuluttajalle näytetään verollinen hinta ensin: 187,00 € (sis. alv 25,5 %). Veroton hinta: 149,00 € + alv.
+- Alv-kanta: Verohallinto, arvonlisäveroprosentit (hakutulos, ei avattu, ks. Lähteet 4 ja 5). Inference: sähköisen kurssin alv on 25,5 %. Vahvistus kirjanpitäjältä ennen myyntiä (unverified).
+
+### Peruuttamisen oikeudellinen perusta (hakutulokset)
+
+- Ennen etäkauppaa myyjän on annettava nimi, maantieteellinen osoite ja sähköpostiosoite sekä tapa peruuttaa. Peruutusilmoitus voi olla lomake tai vapaamuotoinen ilmoitus, esimerkiksi sähköposti (EU Your Europe, Finlex kuluttajansuojalaki 6 luku 9 § ja 12 §, TIEKE, Minilex; hakutulokset, ei avattu tässä kierroksessa; URL-osoitteet eivät tallentuneet tarkistusraporttiin).
+- Jos peruutusehtoja ei ole annettu, peruutusaika voi pidentyä 12 kuukaudella (Minilex, hakutulos, ei avattu tässä kierroksessa).
+- Kuluttajansuojalain 6 luvun 9 ja 12 § on muutettu lailla 573/2026, voimassa 31.7.2026 (hakutulos). Nykyinen sanamuoto on luettava Finlexistä ennen julkaisua. Tätä ei ole tehty.
+- Uutisten mukaan verkkopohjaisesta peruuttamistoiminnosta on tulossa pakollinen vuonna 2026. Päivämäärä ja laajuus eivät ole vahvistettuja (unverified). Tarkista ennen julkaisua.
+- Digitaalisen sisällön ehto: pääsyn heti alkaminen ja peruuttamisoikeuden menetys vaativat nimenomaisen suostumuksen ja hyväksynnän sekä myyjän vahvistuksen (Minilex, hakutulos, ja 1b-kaytannot.md, kohta 5, sisäinen tiedosto, ei avattu tässä kierroksessa). Lomake on ehdotus, ei lakiteksti.
+
+### Ostoehdot ja tiedot ennen ostoa
+
+Ennen ostoa annettavien tietojen lista on tarkistamatta (1b-kaytannot.md, Gaps). Sivulle tulee:
+- Kurssin sisältö (ylhäältä).
+- Hinta alv:n kanssa (ylhäältä).
+- Peruuttamisoikeus ja sen ehdot (kohta "Myyjän tiedot ja peruuttaminen").
+- Että kurssi on itseopiskelua ilman ohjausta eikä tukikanavaa.
+- Tukikysymykset: UKK.
+- Myyjän yhteystiedot ja ostoehdot: omistajan päätös.
+
+### Kuluttajansuojan ja somen merkinnät
 
 Tämä sivu ei ole somepostaus. Sivulla ei ole erillistä mainosmerkintää. Jos sivua mainostetaan somessa, jokainen mainostava julkaisu merkitään mainokseksi (ks. somepostaukset.md).
 
-## Sources
+### Työkalujen kaupallinen käyttö
+
+- CapCut: vain mallipohjat ja materiaalit, joissa lukee "Commercial Use" (CapCut, materiaalilisenssi, hakutulos: https://www.capcut.com/clause/material-license-agreement).
+- Canva Free: ilmainen sisältö vain osana omaa alkuperäistä suunnittelua. Kirjastomusiikkia ei käytetä maksetuissa mainoksissa (Canva, hakutulos: https://www.canva.com/help/licenses-copyright-legal-commercial-use/).
+- ElevenLabs: ilmaisella tasolla ei kaupallista lisenssiä (ElevenLabs-ohjekeskus, hakutulos: https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform).
+
+### Sources
 
 1. Runko, kurssin runko (luonnos), /home/user/taitomaatti/work/tuote-5k/kurssi/runko.md (accessed 2026-12-15)
 2. Esimerkkitunti 4.1, /home/user/taitomaatti/work/tuote-5k/kurssi/esimerkkitunti.md (accessed 2026-12-15)
-3. Käytännöt, digituotteen vaatimukset Suomessa, /home/user/taitomaatti/work/tuote-5k/1b-kaytannot.md (accessed 2026-12-15)
-4. Verohallinto, Mikä muuttuu verotuksessa vuonna 2026, https://vero.fi/tietoa-verohallinnosta/uutishuone/uutiset/uutiset/2025/mik%C3%A4-muuttuu-verotuksessa-vuonna-2026/ (hakutulos, katkelma; accessed 2026-12-15)
-5. Verohallinto, Arvonlisäveroprosentit, https://vero.fi/yritykset-ja-yhteisot/verot-ja-maksut/arvonlisaverotus/arvonlisaveroprosentit/ (hakutulos; accessed 2026-12-15)
-6. Minilex, Peruuttaminen ja digitaalinen sisältö, https://www.minilex.fi/node/107319 (hakutulos; accessed 2026-12-15)
+3. Käytännöt, digituotteen vaatimukset Suomessa, /home/user/taitomaatti/work/tuote-5k/1b-kaytannot.md, kohta 5 (sisäinen tiedosto, ei avattu tässä kierroksessa) (accessed 2026-12-15)
+4. Verohallinto, Mikä muuttuu verotuksessa vuonna 2026, https://vero.fi/tietoa-verohallinnosta/uutishuone/uutiset/uutiset/2025/mik%C3%A4-muuttuu-verotuksessa-vuonna-2026/ (hakutulos, katkelma) (accessed 2026-12-15)
+5. Verohallinto, Arvonlisäveroprosentit, https://vero.fi/yritykset-ja-yhteisot/verot-ja-maksut/arvonlisaverotus/arvonlisaveroprosentit/ (hakutulos, ei avattu) (accessed 2026-12-15)
+6. Minilex, Peruuttaminen ja digitaalinen sisältö, https://www.minilex.fi/node/107319 (hakutulos, ei avattu) (accessed 2026-12-15)
+7. EU Your Europe, peruuttamisoikeus etäkaupassa (hakutulos, URL ei tallentunut raporttiin) (accessed 2026-12-15)
+8. Finlex, Kuluttajansuojalaki 6 luku 9 § ja 12 § (hakutulos, URL ei tallentunut raporttiin, ei luettu nykyisessä muodossa) (accessed 2026-12-15)
+9. CapCut, Material license agreement, https://www.capcut.com/clause/material-license-agreement (hakutulos, ei avattu) (accessed 2026-12-15)
+10. Canva, Licenses, copyright and legal: commercial use, https://www.canva.com/help/licenses-copyright-legal-commercial-use/ (hakutulos, ei avattu) (accessed 2026-12-15)
+11. ElevenLabs, Can I publish the content I generate on the platform?, https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform (hakutulos, ei avattu) (accessed 2026-12-15)
 
-## Gaps
-- Kurssin määrä: runko.md sanoo 18 oppituntia, lista sisältää 17. Ratkaistava.
-- Alv 25,5 % kurssille (sähköinen palvelu, kuluttaja): Verohallinnon sivu ei avautunut, vahvistus kirjanpitäjältä (unverified).
-- Peruuttamisen ilmoituskanava: runko.md:n "ei vastauskanavaa" ja 14 päivän peruuttamisoikeuden toteutus ovat ristiriidassa. Omistajan päätös.
-- Kuluttajansuojalain 6 luvun tarkka teksti ja ennen ostoa annettavien tietojen lista eivät ole luettuja (1b-kaytannot.md, Gaps).
-- Pääsyn toimitustapa ja kesto eivät ole runko.md:ssä. Sivulta ne puuttuvat.
-- Kurssin käyttöehdot (kopiointi, jakaminen, kaupallinen käyttö) puuttuvat runko.md:stä.
-- Työkalujen käyttöliittymät ja ilmaisten tasojen rajat ovat englanninkielisiä ja osin vahvistamattomia (no Finnish source found, ks. runko.md ja esimerkkitunti.md).
+### Gaps
+
+- Myyjän nimi, Y-tunnus, osoite ja sähköposti: puuttuvat. Omistajan päätös.
+- Pääsyn toimitustapa ja kesto: ei päätetty.
+- Alv 25,5 % kurssille: Verohallinnon sivu ei avattu. Kirjanpitäjän vahvistus (unverified).
+- Kuluttajansuojalain 6 luvun nykyinen teksti (laki 573/2026) ei ole luettu. Tarkistettava Finlexistä.
+- Verkkopohjaisen peruuttamistoiminnon pakollisuus ja päivämäärä: unverified.
+- Kurssin käyttöehdot (kopiointi, jakaminen, kaupallinen käyttö): ei päätetty.
+- Työkalujen käyttöliittymät ja ilmaisten tasojen rajat: englanninkielisiä ja osin vahvistamattomia (no Finnish source found).
 - Kohderyhmän koko ja maksuhalu: ei lähteitä (runko.md).
+
+### Korjaukset kierros 2
+
+- Lisätty kohta "Myyjän tiedot ja peruuttaminen" placeholdereineen ([YRITYKSEN NIMI], [Y-TUNNUS], [OSOITE], [SÄHKÖPOSTI]), peruutusohjeineen ja digitaalisen sisällön ehdoin. Merkitty "OMISTAJAN PÄÄTÖS: yhteystiedot ja peruutussähköposti".
+- "Vastauskanava" korvattu muotoon "Ei tukikanavaa; peruutukset ja lakisääteiset yhteydenotot sähköpostilla".
+- Kohta "Tämä kohta kurssin sivulla" poistettu. Peruutustapa on nyt kirjoitettu näkyviin.
+- Hinta esitetty kuluttajahinta ensin: 187,00 € (sis. alv 25,5 %), sitten 149,00 € + alv.
+- Lisätty CapCut-, Canva Free- ja ElevenLabs-kaupallisen käytön rajaukset. Ilmainen versio kuvataan "harjoitteluun" tai "kurssin käymiseen".
+- Lupaus ja moduuli 5: ilmaisilla työkaluilla ei enää väitetä pärjättävän kaupallisessa julkaisussa. Maksullinen taso mainittu.
+- Pääsyn toimitustapa poistettu ostovahvistuksesta. Toimitustapa on avoin.
+- Oppituntien määrä yhtenäistetty 17:ään (runko.md ja sivu).
+- Lähdeviitteet, laskelmat, huomiot ja aukot siirretty SISÄISET HUOMIOT -osioon.
+- Kuluttajansuojan muutokset (laki 573/2026) ja verkkopohjainen peruuttamistoiminto lisätty Gaps-listaan.

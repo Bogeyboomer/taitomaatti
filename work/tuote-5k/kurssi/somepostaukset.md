@@ -1,16 +1,7 @@
 # Somepostaukset: 12 käsikirjoitusta hyväksyttäväksi
 
 Päivätty: 2026-12-15
-Tila: luonnos. Mitään ei ole julkaistu. Jokainen postaus on erillinen hyväksyntäkohde omistajalle, numerot 1-12.
-
-Yleiset säännöt kaikille postauksille:
-- Ei puhetta eikä selostusta. Kaikki tieto on ruudulla tekstinä, näyttökuvina tai kuvakuvauksina. Tekoälyääntä ei käytetä (ilmaisen tason kaupallinen käyttö on epäselvä, runko.md, Avoimet kysymykset).
-- Musiikkia ei käytetä, ellei käyttöoikeus ole selvä. Inference: tämä on varovainen oletus.
-- Ei lupauksia seuraajista, tuloista, myynnistä tai näkyvyydestä. Ei keinotekoista niukkuutta.
-- Kurssi mainitaan vain postauksissa 10-12. Muissa ei mainita kurssia, tuotetta eikä yritystä.
-- Mainosmerkintä: postaukset 10-12 ovat mainoksia ja merkitään (ks. kohta "Merkintä" jokaisessa postauksessa ja Sources-lähteet 3 ja 4).
-
-Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12). Alustat: Reels 5, TikTok 3, LinkedIn 4.
+Tila: luonnos. Mitään ei ole julkaistu. Jokainen postaus on erillinen hyväksyntäkohde omistajalle, numerot 1-12. Korjattu kierros 2.
 
 ---
 
@@ -23,8 +14,8 @@ Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12).
 - Ruudulla: ei kuvaa (tekstipostaus).
 - Kuvaus (caption): sama kuin yllä, lisättynä lopussa: "Mitä ensimmäinen lauseesi on?"
 - Kurssimainos: ei
-- Merkintä: ei vaadita. Inference: ei mainita tuotetta eikä kurssia (ks. Sources 3).
-- Runko-pohja: 1.2 Yhden viestin määrittely.
+- Merkintä: ei vaadita.
+- Sisäinen: Runko-pohja: 1.2 Yhden viestin määrittely. Ei mainita tuotetta eikä kurssia.
 
 ## Postaus 2
 
@@ -40,8 +31,7 @@ Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12).
 - Kuvaus: "Ennen kuvausta tarkista alustan ajantasainen pituusraja. Rajat muuttuvat, joten katso ne alustan omasta ohjeesta."
 - Kurssimainos: ei
 - Merkintä: ei vaadita.
-- Runko-pohja: 1.1 Neljä alustaa ja niiden pituusrajat.
-- Lähde (lyhyt): YouTube Shorts 3 min: https://support.google.com/youtube/answer/15424877?hl=en (hakutulos, englanniksi, no Finnish source found). Muut rajat jätetään pois, koska ne eivät ole varmistettuja (runko.md).
+- Sisäinen: Runko-pohja: 1.1 Neljä alustaa ja niiden pituusrajat. Lähde: YouTube Shorts 3 min (Google, hakutulos, englanniksi, no Finnish source found): https://support.google.com/youtube/answer/15424877?hl=en. Muut rajat jätetty pois, koska niitä ei ole varmistettu (runko.md).
 
 ## Postaus 3
 
@@ -58,7 +48,7 @@ Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12).
 - Kuvaus: "Tarkistuslista ennen kuvausta. Kohta 4 on tärkein: älä lupaa videossa sellaista, mitä et voi näyttää."
 - Kurssimainos: ei
 - Merkintä: ei vaadita.
-- Runko-pohja: 1.3 Ennen tuotantoa -tarkistuslista.
+- Sisäinen: Runko-pohja: 1.3 Ennen tuotantoa -tarkistuslista.
 
 ## Postaus 4
 
@@ -73,7 +63,7 @@ Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12).
 - Kuvaus: "Kolme lähdettä, joista idea syntyy. Jokaisen kohdalla kirjoita yksi kysymys tai yksi havainto ylös. Älä kopioi toisen tekijän videota."
 - Kurssimainos: ei
 - Merkintä: ei vaadita.
-- Runko-pohja: 2.1 Idean kolme lähdettä.
+- Sisäinen: Runko-pohja: 2.1 Idean kolme lähdettä.
 
 ## Postaus 5
 
@@ -90,7 +80,7 @@ Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12).
 - Kuvaus: "Kolmen osan rakenne toimii lyhyelle videolle. Tallenna karuselli, jos teet videon tällä viikolla."
 - Kurssimainos: ei
 - Merkintä: ei vaadita.
-- Runko-pohja: 2.2 Hook ja rakenne.
+- Sisäinen: Runko-pohja: 2.2 Hook ja rakenne.
 
 ## Postaus 6
 
@@ -102,7 +92,7 @@ Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12).
 - Kuvaus: "Pidä yksi värimaailma ja tarkista teksti puhelimen näytöltä. Jos et pysty lukemaan sitä kävelyvauhdilla, se on liian pieni."
 - Kurssimainos: ei
 - Merkintä: ei vaadita.
-- Runko-pohja: 3.2 Tekstit ja brändi.
+- Sisäinen: Runko-pohja: 3.2 Tekstit ja brändi.
 
 ## Postaus 7
 
@@ -114,11 +104,10 @@ Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12).
   2. "Esimerkki: 'AI-tuotettu kuva' pienenä tekstinä kuvan kulmassa"
   3. "Älä väitä kuvaa valokuvaksi tuotteestasi, jos se ei ole sitä"
 - Visuaali: kaksi kuvaa, toinen ilman merkintää ja toinen merkinnällä (kuvakuvaus: "esimerkkikuvat, joissa ei ole tunnistettavaa henkilöä"). Käytä vain kuvia, joiden oikeus on selvä.
-- Kuvaus: "AI-kuvan merkintä ei ole vain kohteliaisuus. Jos kuva on tuotettu tekoälyllä, sano se. Tarkista oman alustasi merkintävaihtoehdot."
+- Kuvaus: "AI-kuvan merkintä on hyvä käytäntö. Jos kuva on tuotettu tekoälyllä, sano se. Tarkista oman alustasi merkintävaihtoehdot."
 - Kurssimainos: ei
 - Merkintä: ei vaadita.
-- Runko-pohja: 3.3 Kuvat ja AI-kuvat.
-- Lähde (lyhyt): merkintäsuositus Keskuskauppakamarin vaikuttajamarkkinointisuositus 2026 (kauppakamari.fi, hakutulos). Tämä on suositus, ei lakiteksti.
+- Sisäinen: Runko-pohja: 3.3 Kuvat ja AI-kuvat. Keskuskauppakamarin vaikuttajamarkkinointisuositus poistettu lähteenä, koska se koskee vaikuttajien markkinointia eikä AI-kuvien merkintää. Merkintä on hyvä käytäntö (Inference), ei lakivelvoite. Lähdettä ei ole tälle väitteelle (unverified).
 
 ## Postaus 8
 
@@ -129,12 +118,13 @@ Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12).
   1. "Vie video"
   2. "Katso vientiruutu: onko siinä ilmoitus tai vesileima?"
   3. "Jos on: älä julkaise. Tarkista projektin sisältö."
-- Visuaali: näyttötallenne viennistä, jossa vientiruutu näkyy (kuvakuvaus: "tallenne CapCutin vientiruudusta, kun se on tarkistettu oikealla sovelluksella"). Tallenne tehdään vasta, kun vientiruutu on varmistettu.
-- Kuvaus: "Vesileiman tarkistus ennen julkaisua. Ilmoitus voi tulla viennin yhteydessä, ja silloin tiedosto saa vesileiman. Lähde: CapCutin ohje (hakutulos)."
+  4. "CapCut: käytä vain mallipohjia ja materiaaleja, joissa lukee 'Commercial Use'."
+  5. "Canva Free: ilmainen sisältö vain osana omaa suunnittelua, ei erillisenä tuotteena. Kirjastomusiikkia ei käytetä maksetuissa mainoksissa."
+- Visuaali: näyttötallenne viennistä, jossa vientiruutu näkyy (kuvakuvaus: "tallenne CapCutin vientiruudusta").
+- Kuvaus: "Vesileiman tarkistus ennen julkaisua. Ilmoitus voi tulla viennin yhteydessä, ja silloin tiedosto saa vesileiman. Tarkista myös käyttöehdot ennen julkaisua."
 - Kurssimainos: ei
 - Merkintä: ei vaadita.
-- Runko-pohja: 4.3 Vientiasetukset ja vesileima.
-- Huomio: CapCutin vientiruudun tarkka ulkoasu on unverified (esimerkkitunti.md). Tallenne on tehtävä ennen julkaisua, muuten kuvakohta on vain kuvaus.
+- Sisäinen: Runko-pohja: 4.3 Vientiasetukset ja vesileima, 3.3 ja kaupalliset rajat. Lähteet (hakutulokset, ei avattu): CapCut-ohje https://www.capcut.com/help/how-to-export-video-without-watermark (no Finnish source found); CapCut-materiaalilisenssi https://www.capcut.com/clause/material-license-agreement; Canva https://www.canva.com/help/licenses-copyright-legal-commercial-use/. Huomio: vientiruudun ulkoasu on unverified (esimerkkitunti.md). Tallenne tehdään vasta, kun vientiruutu on varmistettu oikealla sovelluksella.
 
 ## Postaus 9
 
@@ -145,8 +135,8 @@ Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12).
 - Ruudulla: ei kuvaa.
 - Kuvaus: sama kuin yllä, lopussa: "Mikä väite sinulla on tällä viikolla videossa, jota et ole vielä tarkistanut?"
 - Kurssimainos: ei
-- Merkintä: ei vaadita. Inference: ei mainita kurssia tai tuotetta.
-- Runko-pohja: 6.2 Väitteet ja lupaukset. Lähde: KKV ja kuluttajansuojalaki (runko.md, Lähteet). Tarkistamaton: runko.md toteaa, että lain nykyistä tekstiä ei ole luettu.
+- Merkintä: ei vaadita.
+- Sisäinen: Runko-pohja: 6.2 Väitteet ja lupaukset. Lähde: KKV, Misleading actions in marketing (englanniksi, hakutulos, https://www.kkv.fi/en/consumer-affairs/marketing-sales-and-indicating-prices/marketing-and-practices-in-a-customer-relationship/misleading-actions-in-marketing-and-in-customer-relationship/) ja kuluttajansuojalaki (runko.md). Lain nykyistä tekstiä ei ole luettu (unverified).
 
 ## Postaus 10
 
@@ -157,15 +147,14 @@ Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12).
 - Ruudulla:
   1. "Mainos"
   2. "Somevideo tekoälyn avulla: ideasta julkaisuun"
-  3. "6 moduulia: alusta, käsikirjoitus, visuaalit, leikkaus, ääni, julkaisu"
-  4. "Ei ohjausta, ei live-tapaamisia, ei vastauskanavaa. Tuki on UKK."
-  5. "Hinta 149,00 EUR + alv. Kuluttajahinta 187,00 EUR."
+  3. "6 moduulia ja 17 oppituntia: alusta, käsikirjoitus, visuaalit, leikkaus, ääni, julkaisu"
+  4. "Ei ohjausta, ei live-tapaamisia. Tuki on UKK. Ei tukikanavaa; peruutukset ja lakisääteiset yhteydenotot sähköpostilla."
+  5. "Kuluttajahinta 187,00 € (sis. alv 25,5 %). Veroton hinta 149,00 € + alv."
 - Visuaali: moduulilista tekstikorttina (kuvakuvaus: "yksi kortti, jossa on 6 riviä"). Ei kasvoja, ei ääntä.
 - Kuvaus: "Mainos: itseopiskelukurssi, jossa tehdään yksi lyhyt somevideo ilman ohjausta. Ei lupauksia seuraajista tai myynnistä. Kurssin tiedot: [myyntisivun linkki, ei vielä julkaistu]."
 - Kurssimainos: kyllä
-- Merkintä: "Mainos" ruudulla ja kuvauksen ensimmäisellä rivillä. Perustelu: omistajan oma tuote, KKV:n ja Keskuskauppakamarin ohje, epäselvissä tapauksissa mainosmerkintä auttaa (1b-kaytannot.md, kohta 6; yrittajat.fi, hakutulos).
-- Runko-pohja: "Lupaus" ja moduulilista (runko.md).
-- Hinta-rivi on runko.md:n mukainen. Alv-laskelma on myyntisivu.md:ssä, ja se on vahvistettava (unverified).
+- Merkintä: "Mainos" ruudulla ja kuvauksen ensimmäisellä rivillä.
+- Sisäinen: Runko-pohja: "Lupaus" ja moduulilista (runko.md). Merkinnän perustelu: omistajan oma tuote. Lähteet: 1b-kaytannot.md, kohta 6 (sisäinen tiedosto), yrittajat.fi (hakutulos, referaatti KKV:n ohjeesta). Hinta-rivi on myyntisivu.md:n mukainen. Alv 25,5 % on vahvistettava kirjanpitäjältä (unverified).
 
 ## Postaus 11
 
@@ -177,14 +166,14 @@ Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12).
   1. "Mainos"
   2. "Ei henkilökohtaista ohjausta"
   3. "Ei live-tapaamisia"
-  4. "Ei vastauskanavaa, tuki on UKK"
+  4. "Ei tukikanavaa; tuki on UKK. Peruutukset ja lakisääteiset yhteydenotot sähköpostilla."
   5. "Ei lupauksia seuraajista, myynnistä tai tuloista"
   6. "Ostaessasi: 14 päivän peruuttamisoikeus. Digitaalisen sisällön ehdot: myyntisivu."
 - Visuaali: tekstikortit (kuvakuvaus: "kuusi korttia, jokaisessa yksi rivi").
 - Kuvaus: "Mainos. Kurssi on itseopiskelua. Jos tarvitset ohjausta tai vastauksia, tämä ei ole sinulle. Lisätiedot: [myyntisivun linkki, ei vielä julkaistu]."
 - Kurssimainos: kyllä
-- Merkintä: "Mainos" ruudulla ja kuvauksen ensimmäisellä rivillä (sama perustelu kuin postaus 10).
-- Runko-pohja: "Mitä kurssi ei sisällä" ja "Ei lupauksia" (runko.md). Peruuttamisoikeus: Minilex (https://www.minilex.fi/node/107319, hakutulos).
+- Merkintä: "Mainos" ruudulla ja kuvauksen ensimmäisellä rivillä.
+- Sisäinen: Runko-pohja: "Mitä kurssi ei sisällä" ja "Ei lupauksia" (runko.md). Peruuttamisoikeus: Minilex (https://www.minilex.fi/node/107319, hakutulos, ei avattu). Digitaalisen sisällön ehdot: myyntisivu.md.
 
 ## Postaus 12
 
@@ -193,41 +182,68 @@ Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12).
 - Mainosmerkintä ensimmäisellä rivillä: "Mainos."
 - Teksti postaukseen:
   "Mainos. Kurssi: Somevideo tekoälyn avulla: ideasta julkaisuun.
-  Hinta on 149,00 EUR ilman alv:tä. Alv 25,5 % on 38,00 EUR, joten kuluttajahinta on 187,00 EUR.
-  Kurssi on itseopiskelua. Ei ohjausta, ei live-tapaamisia, ei vastauskanavaa. Tuki on UKK.
+  Kuluttajahinta on 187,00 € (sis. alv 25,5 %). Veroton hinta on 149,00 € + alv.
+  Kurssi on itseopiskelua. Ei ohjausta, ei live-tapaamisia. Tuki on UKK. Ei tukikanavaa; peruutukset ja lakisääteiset yhteydenotot sähköpostilla.
   Peruuttamisoikeus on 14 päivää sopimuksesta. Digitaalisen sisällön kohdalla ehdot ovat myyntisivulla.
   Tiedot ja ehdot: [myyntisivun linkki, ei vielä julkaistu]."
 - Ruudulla: ei kuvaa.
 - Kuvaus: sama kuin teksti yllä.
 - Kurssimainos: kyllä
-- Merkintä: "Mainos" ensimmäisellä rivillä. Perustelu: sama kuin postaus 10.
-- Runko-pohja: "Hinta ja alv" ja "Mitä kurssi ei sisällä" (runko.md). Peruuttamisoikeus: 1b-kaytannot.md, kohta 5, ja Minilex.
-- Huomio: linkki myyntisivulle on vain paikkamerkki. Ennen julkaisua linkki täytetään vain, jos omistaja hyväksyy sivun.
+- Merkintä: "Mainos" ensimmäisellä rivillä.
+- Sisäinen: Runko-pohja: "Hinta ja alv" ja "Mitä kurssi ei sisällä" (runko.md). Peruuttamisoikeus: 1b-kaytannot.md, kohta 5, ja Minilex (https://www.minilex.fi/node/107319). Huomio: linkki myyntisivulle on paikkamerkki. Linkki täytetään vain, kun omistaja hyväksyy myyntisivun.
 
 ---
 
-## Merkintäpäätös (kaikki postaukset)
+## SISÄISET HUOMIOT (ei julkaista)
 
-Päätös omistajalle: postaukset 10-12 merkitään mainoksiksi. Postaukset 1-9 eivät mainitse kurssia eikä tuotetta, joten niihin ei lisätä merkintää.
+### Yleiset säännöt postauksille
 
-Inference: KKV:n mukaan yrityksen tilillä tehty julkaisu on lähtökohtaisesti markkinointia, vaikka mainosmerkintää ei aina vaadita (yrittajat.fi, hakutulos). Siksi ilmaiset postaukset eivät ole täysin riskittömiä, jos ne tehdään samalta tililtä, joka myy kurssia. Tämä on oma päätelmäni, ei lähteen väite. Omistajan kannattaa päättää, käyttääkö ilmaisia postauksia omalta tililtään vai erillisellä tilillä, ja tarkistaa KKV:n ohje ennen julkaisua.
+- Ei puhetta eikä selostusta. Kaikki tieto on ruudulla tekstinä, näyttökuvina tai kuvakuvauksina. Tekoälyääntä ei käytetä: ilmaisen tason ääni ei ole kaupallisessa käytössä sallittu (ElevenLabs-ohjekeskus, hakutulos). Runko.md, Avoimet kysymykset.
+- Musiikkia ei käytetä, ellei käyttöoikeus ole selvä. Inference: varovainen oletus.
+- Ei lupauksia seuraajista, tuloista, myynnistä tai näkyvyydestä. Ei keinotekoista niukkuutta.
+- Kurssi mainitaan vain postauksissa 10-12. Muissa ei mainita kurssia, tuotetta eikä yritystä.
+- Mainosmerkintä: postaukset 10-12 ovat mainoksia ja merkitään.
 
-## Sources
+Jakauma: 9 ilmaista arvoa (postaukset 1-9), 3 kurssimainosta (postaukset 10-12). Alustat: Reels 5 (2, 4, 7, 8, 10), TikTok 3 (3, 6, 11), LinkedIn 4 (1, 5, 9, 12).
+
+### Merkintäpäätös (omistajalle)
+
+Postaukset 10-12 merkitään mainoksiksi. Postaukset 1-9 eivät mainitse kurssia eikä tuotetta, joten niihin ei lisätä merkintää.
+
+Inference: KKV:n mukaan yrityksen tilillä tehty julkaisu on lähtökohtaisesti markkinointia, vaikka mainosmerkintää ei aina vaadita (yrittajat.fi, hakutulos). Siksi ilmaiset postaukset eivät ole täysin riskittömiä, jos ne tehdään samalta tililtä, joka myy kurssia. Omistajan kannattaa päättää, käyttääkö ilmaisia postauksia omalta tililtään vai erillisellä tilillä, ja tarkistaa KKV:n ohje ennen julkaisua.
+
+### Sources
 
 1. Runko, /home/user/taitomaatti/work/tuote-5k/kurssi/runko.md (accessed 2026-12-15)
 2. Esimerkkitunti 4.1, /home/user/taitomaatti/work/tuote-5k/kurssi/esimerkkitunti.md (accessed 2026-12-15)
-3. Käytännöt, digituotteen vaatimukset ja somemerkintä, /home/user/taitomaatti/work/tuote-5k/1b-kaytannot.md, kohta 6 (accessed 2026-12-15)
-4. Yrittäjät, Mainostitko yritystäsi henkilökohtaisella sometilillä, https://www.yrittajat.fi/uutiset/mainostitko-yritystasi-henkilokohtaisella-sometililla-tata-viranomaisen-ohjetta-et-ehka-tiennyt/ (hakutulos, referaatti KKV:n ohjeesta; accessed 2026-12-15)
-5. Keskuskauppakamari, Vaikuttajamarkkinointisuositus 2026, https://kauppakamari.fi/wp-content/uploads/2026/02/Vaikuttajamarkkinointisuositus_2026_25.2.2026.pdf (hakutulos; accessed 2026-12-15)
-6. Minilex, Peruuttaminen ja digitaalinen sisältö, https://www.minilex.fi/node/107319 (hakutulos; accessed 2026-12-15)
-7. Google, Understand three-minute YouTube Shorts, https://support.google.com/youtube/answer/15424877?hl=en (hakutulos; accessed 2026-12-15; no Finnish source found)
-8. CapCut, How can I export a video without a watermark, https://www.capcut.com/help/how-to-export-video-without-watermark (hakutulos; accessed 2026-12-15; no Finnish source found)
-9. Myyntisivu, /home/user/taitomaatti/work/tuote-5k/kurssi/myyntisivu.md (accessed 2026-12-15)
+3. Käytännöt, digituotteen vaatimukset ja somemerkintä, /home/user/taitomaatti/work/tuote-5k/1b-kaytannot.md, kohta 6 (sisäinen tiedosto, ei avattu tässä kierroksessa) (accessed 2026-12-15)
+4. Yrittäjät, Mainostitko yritystäsi henkilökohtaisella sometilillä, https://www.yrittajat.fi/uutiset/mainostitko-yritystasi-henkilokohtaisella-sometililla-tata-viranomaisen-ohjetta-et-ehka-tiennyt/ (hakutulos, referaatti KKV:n ohjeesta, ei avattu) (accessed 2026-12-15)
+5. Minilex, Peruuttaminen ja digitaalinen sisältö, https://www.minilex.fi/node/107319 (hakutulos, ei avattu) (accessed 2026-12-15)
+6. Google, Understand three-minute YouTube Shorts, https://support.google.com/youtube/answer/15424877?hl=en (hakutulos, ei avattu; no Finnish source found) (accessed 2026-12-15)
+7. CapCut, How can I export a video without a watermark, https://www.capcut.com/help/how-to-export-video-without-watermark (hakutulos, ei avattu; no Finnish source found) (accessed 2026-12-15)
+8. CapCut, Material license agreement, https://www.capcut.com/clause/material-license-agreement (hakutulos, ei avattu) (accessed 2026-12-15)
+9. Canva, Licenses, copyright and legal: commercial use, https://www.canva.com/help/licenses-copyright-legal-commercial-use/ (hakutulos, ei avattu) (accessed 2026-12-15)
+10. KKV, Misleading actions in marketing and in customer relationship (englanniksi), https://www.kkv.fi/en/consumer-affairs/marketing-sales-and-indicating-prices/marketing-and-practices-in-a-customer-relationship/misleading-actions-in-marketing-and-in-customer-relationship/ (hakutulos, ei avattu) (accessed 2026-12-15)
+11. Myyntisivu, /home/user/taitomaatti/work/tuote-5k/kurssi/myyntisivu.md (accessed 2026-12-15)
+12. ElevenLabs, Can I publish the content I generate on the platform?, https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform (hakutulos, ei avattu) (accessed 2026-12-15)
 
-## Gaps
-- Alustakohtaiset pituusrajat (Instagram, TikTok, LinkedIn) eivät ole varmistettuja, joten postaus 2 ei luettele niitä (runko.md).
-- CapCutin vientiruudun ulkoasu on vahvistamatta (esimerkkitunti.md). Postaus 8 vaatii tallenteen ennen julkaisua.
+### Gaps
+
+- Alustakohtaiset pituusrajat (Instagram, TikTok, LinkedIn) eivät ole varmistettuja, joten postaus 2 ei luettele niitä.
+- CapCutin vientiruudun ulkoasu on vahvistamatta. Postaus 8 vaatii tallenteen ennen julkaisua.
 - Kurssin myyntisivun linkki ja julkaisupäivä puuttuvat. Postaukset 10-12 sisältävät paikkamerkin.
+- Yrityksen nimi, Y-tunnus, osoite ja sähköposti puuttuvat. Postaukset 10-12 viittaavat peruutussähköpostiin [SÄHKÖPOSTI], joka on täytettävä ennen julkaisua.
 - Tekijänoikeus ja musiikin käyttöoikeus: ei lähteitä. Varovainen oletus on, ettei musiikkia käytetä.
-- KKV:n oma vaikuttajamarkkinointiohje ei ole luettu kokonaan. Merkintäsuositukset perustuvat hakutuloksiin ja Keskuskauppakamarin suositukseen (1b-kaytannot.md, kohta 6).
+- Keskuskauppakamarin ohje ei ole AI-merkinnän lähde. AI-merkinnän velvoitetta ei ole löytynyt lähteistä.
 - Kohderyhmän koko ja kiinnostus: ei lähteitä (runko.md).
+
+### Korjaukset kierros 2
+
+- Postaus 7: Keskuskauppakamarin suositus poistettu lähteenä. Kuvaus muotoiltu hyvänä käytäntönä, ei velvoitteena.
+- Postaukset 10-12: "ei vastauskanavaa" korvattu muotoon "ei tukikanavaa; peruutukset ja lakisääteiset yhteydenotot sähköpostilla". Peruutussähköposti on paikkamerkki [SÄHKÖPOSTI].
+- Postaus 10 ja 12: hinta esitetty kuluttajahinta ensin: 187,00 € (sis. alv 25,5 %), sitten veroton hinta 149,00 € + alv.
+- Postaus 8: lisätty CapCut "Commercial Use" -varoitus ja Canva Free -varoitus.
+- Postaus 2 ja muut: "Runko-pohja" ja "Lähde" -rivit siirretty kohtaan "Sisäinen:". Yleiset säännöt ja merkintäpäätös siirretty tämän otsikon alle.
+- Postaus 10: "6 moduulia ja 17 oppituntia" (oppituntien määrä yhtenäistetty).
+- Postaus 11: "Ei vastauskanavaa, tuki on UKK" korvattu.
+- Postaus 8: tallennevaatimus siirretty Sisäinen-riville.
