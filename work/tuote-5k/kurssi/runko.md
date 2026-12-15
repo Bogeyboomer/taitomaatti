@@ -70,7 +70,7 @@ Työkalut: CapCut (ilmainen versio). Käyttöliittymän vaiheet ovat luonnoksia 
 Kaupallinen käyttö (CapCut): käytä vain mallipohjia ja materiaaleja, joissa lukee "Commercial Use". Ehto koskee jokaista materiaalia erikseen (CapCut, materiaalilisenssi, hakutulos: https://www.capcut.com/clause/material-license-agreement).
 
 4.1 Ensimmäinen 30 sekunnin leikkaus ja vienti. Osaat leikata klipit, järjestää ne ja viedä videon ulos. (Esimerkkitunti, ks. esimerkkitunti.md.)
-4.2 Tekstitys ja tahdistus. Osaat lisätä tekstitykset ja tahdistaa ne tauluun tai ääneen.
+4.2 Tekstitys ja tahdistus. Osaat lisätä tekstitykset ja tahdistaa ne tahtiin kuvan tai puheen kanssa.
 4.3 Vientiasetukset ja vesileima. Osaat tarkistaa, onko viennissä vesileima, ja tietää, että se voi johtua projektin Pro-sisällöstä (CapCut-ohje, hakutulos: https://www.capcut.com/help/join-capcut-pro-for-exporting).
 
 ### Moduuli 5: Ääni tekoälyllä

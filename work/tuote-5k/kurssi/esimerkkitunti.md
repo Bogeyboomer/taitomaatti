@@ -3,7 +3,6 @@
 Kurssi: "Lyhyet somevideot tekoälyllä" (työnimi, ks. runko.md)
 Moduuli 4: Leikkaus CapCutilla
 Oppitunnin kesto: noin 25 minuuttia (Inference: arvio, ei testattu)
-Tila: luonnos, ei julkaistu. Korjattu kierros 2.
 
 ## Tavoite
 
