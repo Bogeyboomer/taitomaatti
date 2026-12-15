@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: none running. tuote-5k phase 3 done (17 lessons as files, checked twice, 2 last fixes by lead not rechecked). Waiting on the user's decision on phase 4. Nothing published.
+- Open tasks: tuote-5k phase 4 paused before sign ups: automated testing would break CapCut terms; Canva blocks bots. Waiting for the user: manual test by a person, or stop the course.
 - Known: about 10k followers in total, views unknown, the user must not appear in the course.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: phase 4 card (tool tests) waiting for the user's yes; then network change prompt, then sign ups.
+- Next step: user's choice between manual test and stopping the course.
 
 ## Entries
 
@@ -19,6 +19,16 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-15  tuote-5k  DECISION
+What: Phase 4 card approved, then paused before any sign up. New personal environment "taitomaatti" created (user approved) with canva.com, www.canva.com, static.canva.com, capcut.com, www.capcut.com. No accounts created.
+Why: CapCut Terms of Service (served page, US section, updated 15.4.2026) forbid using "automated scripts or other technologies to ... interact with the Services": https://www.capcut.com/clause/terms-of-service . EU version not seen. Canva answers automated requests with a bot check page (403), its terms could not be read. Driving either tool with a script would break terms or bypass a bot check, so the lead stopped and asked the user.
+Reversible: yes, the environment can be deleted in settings
+
+### 2026-12-15  tuote-5k  LESSON
+What: Check a service's terms on automation before planning agent tests in it. Tool lessons cannot be tested by agents here; only a person can.
+Why: Same as above.
+Reversible: yes
 
 ### 2026-12-15  tuote-5k  DECISION
 What: User gave an email address for the free Canva and CapCut test accounts (address kept out of this repo on purpose). Read as yes to creating the two test accounts. Network change still needs its own approval prompt; phase 4 card proposed, waiting for yes.
