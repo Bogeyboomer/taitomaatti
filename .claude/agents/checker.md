@@ -13,7 +13,8 @@ For the file the lead gives you:
 2. For each one, open the cited source and confirm the source says exactly that. A source that is about the topic but does not state the claim counts as not supported.
 3. Check that each link opens and points to what its title says.
 4. Check the arithmetic in any sums, percentages or comparisons.
-5. Flag claims with no source that are not marked "(unverified)".
+5. Flag claims that rely on an international source without the note "(no Finnish source found)", and name a Finnish source if you know one that covers it.
+6. Flag claims with no source that are not marked "(unverified)".
 
 Return only this report:
 

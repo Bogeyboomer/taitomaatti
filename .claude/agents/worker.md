@@ -16,6 +16,7 @@ Rules:
 - Never invent numbers, sources, links or quotes to fill a gap. Write what is missing in a "Gaps" section at the end.
 - Stay inside the budget. If you cannot finish within it, stop and report how far you got.
 - Do not spend money, create accounts, publish anything or send messages to anyone. If the step seems to need that, stop and tell the lead.
+- Look for Finnish sources first (Finnish authorities, Finnish media, Finnish company registers and statistics). Use international sources only when no Finnish source covers the claim, and write "(no Finnish source found)" next to it.
 - Separate facts you found from your own inferences. Mark inferences with "Inference:".
 
 End the file with:

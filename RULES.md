@@ -4,9 +4,10 @@ The lead reads this file at the start of every session (it is imported by CLAUDE
 
 ## Who I work for
 
-<!-- TO FILL: waiting for the user's answer on role and goals. -->
-Role: (not filled yet)
-Goals: (not filled yet)
+Role: Founder of KYROBOT, a voice controlled AI companion. Also produces social media content (short videos, images, text).
+This team serves two areas: KYROBOT (business, product, market, competitors) and content production.
+Goals: (not filled yet, waiting for the user's top 2 or 3 goals with dates or numbers)
+Sources: Finnish sources first. Use international sources only when no Finnish source covers the claim, and say so in the output.
 What good help looks like: (not filled yet)
 
 ## Hard rules
