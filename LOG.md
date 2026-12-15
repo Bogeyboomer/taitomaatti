@@ -4,7 +4,7 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 1c (new product) card proposed, waiting for yes. Course stopped and archived.
+- Open tasks: tuote-5k phase 1c running: step 1 options (work/tuote-5k/1c-vaihtoehdot.md). Course stopped and archived.
 - Known: about 10k followers in total, views unknown, the user must not appear in the course.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
 - Next step: on yes, 1c options step (worker), check, practicalities step, check, decision page.
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-15  tuote-5k  DECISION
+What: Phase 1c card approved: budget 3 worker, 2 checker, 0 EUR. New constraint: product quality must be fully checkable by agents in this sandbox (no tools that forbid automation or block bots). Step 1 (options) started.
+Why: User: "Kyllä".
+Reversible: yes
 
 ### 2026-12-15  tuote-5k  DECISION
 What: Course "Lyhyet somevideot tekoälyllä" stopped. Files stay in work/tuote-5k/kurssi/ as archive. User asked to start developing a new product for the same 5 000 EUR/month goal; phase 1c card proposed.
