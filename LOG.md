@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k: user approved the course draft direction. Phase 3 card (write the remaining 16 lessons) proposed, waiting for yes. Selling, publishing, accounts and network changes are NOT approved.
+- Open tasks: tuote-5k phase 3 running: 16 lessons written as files in work/tuote-5k/kurssi/oppitunnit/ (4 batches in parallel). Nothing published.
 - Known: about 10k followers in total, views unknown, the user must not appear in the course.
-- Waiting on the user: yes to phase 3 card; separately yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email they use); seller contact details; delivery method
-- Next step: on yes, workers write lessons in batches as files
+- Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
+- Next step: 4 worker batches, checker x2, fix round, recheck
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-15  tuote-5k  DECISION
+What: Phase 3 card approved: write the remaining 16 lessons as files, budget 5 worker, 3 checker, 0 EUR. Network hosts and test accounts not answered, so not done.
+Why: User: "Kyllä, aloita vaihe 3".
+Reversible: yes
 
 ### 2026-12-15  tuote-5k  DECISION
 What: User approved the course ("Hyväksyn kurssin") after reading the draft. Interpreted as approval of content and direction only; not of selling, publishing, creating accounts or changing network settings, which need separate yes per RULES.md.
