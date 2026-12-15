@@ -4,9 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 1b done; decision page work/tuote-5k/paatos-1b.md waiting for user's decision.
-- Waiting on the user: decision on recommendation (Finnish self-study short video course, 149 EUR, FAQ-only support); follower counts and typical views; whether his face or voice may appear; whether to allow source hosts in network settings
-- Next step: if approved, task card for phase 2 (build course outline and sales page)
+- Open tasks: tuote-5k phase 1b decision page (course) answered in part; phase 2 card proposed, waiting for yes.
+- Known: about 10k followers in total (user's estimate), views unknown, the user must not appear in the course (no face, no voice).
+- Waiting on the user: explicit yes or no to the course recommendation and the phase 2 card
+- Next step: on yes, worker builds course outline, sample lesson, sales page and post scripts as files; nothing is published
 
 ## Entries
 
@@ -18,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-15  tuote-5k  DECISION
+What: User: about 10k followers, views unknown, user must not appear in the course. Course must be made with AI voice and visuals or text only.
+Why: User's answers to the phase 1b open questions.
+Reversible: yes
 
 ### 2026-12-15  tuote-5k  STATUS
 What: Phase 1b done within budget (3 worker, 2 checker, 0 EUR). No option passed all constraints with verified sources. Recommended: Finnish self-study short video course, 149 EUR VAT 0, 34 sales/month, FAQ-only support.
