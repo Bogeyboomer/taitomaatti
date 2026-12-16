@@ -6,7 +6,7 @@ Recommendation: Ei rakenneta mitään. Kumpikaan ehdollinen ehdokas ei ole oikea
 
 Evidence (hakutuloksia, sivuja ei saatu auki; ei suomalaista lähdettä):
 - Overwolf-alustalla on sovelluskohtainen tilaus, ja esimerkiksi Dota Coachin Lite-taso 1,99 $/kk myydään sen kautta. Tämä todistaa, että alustalla maksetaan, mutta vain yhden pelin sovelluksesta. https://dotacoach.gg/en/app/faqs
-- Overwolfin osuus tuloista on 20–30 %, vakiona 30 %. https://www.overwolf.com/our-commitment
+- Overwolfin osuus tuloista on 20 - 30 %, vakiona 30 %. https://www.overwolf.com/our-commitment
 - Ainoa vahva maksusignaali oli Minecraft-modin Patreon (128 maksavaa jäsentä, ei varmennettu), mutta se on sidottu yhteen peliin. https://www.patreon.com/dragonfiremc/about
 - Suorituskykytyökalut, ohjainasetukset, tähtäinristit ja simulaattoritelemetria kaatuivat ilmaisiin vastineisiin (Razer Cortex, Steam Input, SimHubin ilmaisversio). https://www.razer.com/cortex/booster
 - Testissä tämä ympäristö torjui yhteydet store.steampowered.com ja itch.io (proxy 403). Siksi kahdeksan hakukierrosta on nojannut hakutulosten pätkiin.
