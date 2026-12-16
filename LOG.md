@@ -20,6 +20,11 @@ Why: <one line, with link if any>
 Reversible: yes / no
 ```
 
+### 2026-12-16  studioapuri  LESSON
+What: Owner's stream PC has an RTX 2070 Super (8 GB). Local human-looking avatar while gaming is ruled out for the owner: MuseTalk via LiveTalking is measured at 42 fps alone on an RTX 3080 Ti (25 fps needed), the 2070 Super is weaker, and 8 GB VRAM is shared with the game and speech recognition (3-4 GB). Product must run in the cloud if built.
+Why: User: "Rtx 2070 super"; LiveTalking FPS table (github.com/lipku/LiveTalking).
+Reversible: yes
+
 ### 2026-12-16  studioapuri  DECISION
 What: Card approved. Goal: find out whether a human-looking co-host avatar can be produced in real time for a live stream profitably (paid avatar services and free open models; price per minute, latency, transparent output, OBS). Done when: checked comparison table and decision page with the cost of one 3-hour stream per option. Budget: 2 worker, 2 checker, 0 EUR.
 Why: User: "Kyllä, hyväksyn kortin".
