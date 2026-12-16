@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-peli step 3 done (work/tuote-peli/3-vertailu.md: no competitor shown to talk only in silences or speak Finnish/English; Cohost closest). Last checker running. Budget after it: 0 worker, 0 checker.
+- Open tasks: tuote-peli budget spent (3 worker, 3 checker). Decision page work/tuote-peli/paatos-3.md: difference vs competitors thin; recommends a 0 EUR one-evening test of the Streamlabs co-host in Finnish/English on the owner stream. A prototype needs a new card.
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: check 3-vertailu.md with the added checker call, then decision page.
+- Next step: owner yes/no to the Streamlabs test; record the result; then new card for a prototype if a gap is shown.
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  tuote-peli  STATUS
+What: Step 3 comparison checked: FAIL. Streamlabs markets talking "when the stream is a little quiet"; ai_licia claims long-term viewer memory. Remaining unverified differences: Finnish/English mixed speech, and an AI voice over merged Twitch/YouTube/Kick chat that works in OBS. Recommendation: owner tests Streamlabs co-host for one evening (0 EUR) before any prototype. Card budget spent.
+Why: work/tuote-peli/paatos-3.md, 3-vertailu.check.md.
+Reversible: yes
 
 ### 2026-12-16  tuote-peli  DECISION
 What: Owner approved using the last worker call for a competitor comparison of v1 features (chat, memory, talks in silences, multistream, Finnish/English) and platform chat APIs, and added 1 checker call to the card (budget now 3 worker, 3 checker, 0 EUR).
