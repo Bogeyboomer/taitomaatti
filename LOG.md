@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-peli step 1 running: wide search for game-agnostic gamer products with paid demand and no free equivalent (work/tuote-peli/1-vaihtoehdot.md). Budget left after it: 2 worker, 2 checker, 0 EUR.
+- Open tasks: tuote-peli step 1 done (work/tuote-peli/1-vaihtoehdot.md: no candidate passes both gates, two conditional). Checker 1 of 2 running. Budget left after it: 2 worker, 1 checker.
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: check 1-vaihtoehdot.md, one fix round if needed, then decision page. Audience poll (kysely-luonnos.md) still unanswered.
+- Next step: read checker report, then decision page. Audience poll (kysely-luonnos.md) still unanswered.
 
 ## Entries
 
