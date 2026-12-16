@@ -4,7 +4,7 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 1d (global product) card proposed, waiting for yes and for the answer on one-time platform verification by the owner.
+- Open tasks: tuote-5k phase 1d running: step 1 options (work/tuote-5k/1d-vaihtoehdot.md). Owner will do one-time marketplace verification.
 - Known: about 10k followers in total, views unknown, the user must not appear in the course.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
 - Next step: on yes, 1d options step (worker), check, terms and demand step, check, decision page.
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  tuote-5k  DECISION
+What: Phase 1d card approved: global English digital product on an international marketplace, budget 3 worker, 2 checker, 0 EUR. Owner agreed to do a one-time identity, tax and bank verification on the chosen marketplace. Step 1 (options) started.
+Why: User: "Kyllä, hyväksyn kortin ja teen vahvistuksen".
+Reversible: yes
 
 ### 2026-12-16  tuote-5k  DECISION
 What: User rejected Finland-only products (B calendar, F data pack): market too small, product must be global. Calendar test dropped. Phase 1d card proposed: global products sold through marketplaces with their own buyer search; open question whether the owner will do a one-time identity and tax verification on a platform.
