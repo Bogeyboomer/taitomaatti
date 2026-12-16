@@ -4,8 +4,8 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 1e (product sold through the KYROBOT brand) card proposed; waiting for yes and for where the ~10k followers are. Pixel pack archived.
-- Known: about 10k followers in total, views unknown, the user must not appear in the course.
+- Open tasks: tuote-5k phase 1e card (gaming product sold via the owner's stream and the KYROBOT brand) waiting for yes, platform, audience language and viewer count. Pixel pack archived.
+- Known: about 10k followers in total, views unknown. Audience is on the owner's own streaming account, mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
 - Next step: user's answer on audience and the 1e card.
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  tuote-5k  DECISION
+What: Owner's audience is on the owner's own streaming account, mainly PUBG gameplay. Owner can advertise there, but the product must relate to gaming. Card 1e updated with that constraint plus: no cheats, macros or anything breaking game terms, and no use of PUBG names or art. Waiting for yes, the platform, the audience language and the usual viewer count.
+Why: User: "Striimaan omalla tililläni pääasiassa pubg-pelaamista, jossa voin kyllä mainostaa mutta tuotteen/palvelun on liityttävä jotenkin pelaamiseen".
+Reversible: yes
 
 ### 2026-12-16  tuote-5k  DECISION
 What: Pixel-art pack not taken to sale (lead recommendation after the owner's AI objection; files kept as archive). Owner confirmed the KYROBOT brand can be the distribution channel without the owner's face. Open: which accounts hold the ~10k followers and what they follow; phase 1e card proposed.
