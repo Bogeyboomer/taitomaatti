@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 1f stopped; decision page work/tuote-5k/paatos-1f.md waiting: publish an audience question (draft kysely-luonnos.md), how to get the answers, keep or change the 5k goal.
+- Open tasks: tuote-5k phase 1f step 1b running: demand-first search (work/tuote-5k/1f-vaihtoehdot-2.md). Budget left after it: 1 worker, 1 checker.
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: user's answer to paatos-1f.md.
+- Next step: check 1f-vaihtoehdot-2.md (last checker), then decision page.
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  tuote-5k  DECISION
+What: Owner said the search got stuck on clipping and may be looking in the wrong places. Lead agreed: the 1f brief was anchored on clip saving. Started a demand-first search (step 1b, worker 2 of 3 in the 1f budget) in gamer marketplaces (Overwolf, Steam tools, Twitch Extensions, Discord apps, mod sites), player request threads and official game APIs (e.g. PUBG developer API). Audience question stays available as a parallel option.
+Why: User: "Nyt jäit kiinni klippaamiseen, on paljon muutakin mitä voisi kehitellä, et ehkä vain osaa etsiä oikeista paikoista".
+Reversible: yes
 
 ### 2026-12-16  tuote-5k  STATUS
 What: Phase 1f stopped after step 1 (1 of 3 worker, 1 of 2 checker, 0 EUR). Options FAIL: Medal already offers free voice clipping ("Medal, clip that"), plus ClipTool and RecordThat, so candidate A's gap is gone. Recommendation: do not build; ask the owner's audience with an open question (draft in kysely-luonnos.md) and build only what they ask for. Rest of the budget kept.
