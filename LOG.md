@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: studioapuri: fix round done (full chain 3,01-6,91 USD per 3 h stream, 60-138 USD per 20-stream month for open model on rented GPU). Last checker running. Owner asked whether the gaming PC can run it locally; lead said probably not, asked GPU model and multistream method.
+- Open tasks: studioapuri done, budget spent (2 worker, 2 checker). Decision page work/studioapuri/paatos-1.md: do not build the video avatar now; if continued, voice-only human-like co-host tested on the owner stream (new card). Streamlabs 0 EUR test still open.
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: check 1-vertailu.md, one fix round if needed, then decision page.
+- Next step: owner decision on paatos-1.md.
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  studioapuri  STATUS
+What: Comparison checked twice; arithmetic verified. Cheapest legal option (LiveTalking + MuseTalk on rented GPU) 3,01-6,91 USD per 3 h stream, 60-138 USD per 20-stream month; HeyGen 540 USD per stream. Real-time on rented GPU and Finnish lip sync unproven; owner PC (RTX 2070 Super) cannot run it. Recommendation: do not build the video avatar now; a voice-only human-like co-host (about 2-4 USD per stream) is the fallback. Lead fixed two wording errors after the last check (not rechecked).
+Why: work/studioapuri/paatos-1.md, 1-vertailu.check.md, 1-vertailu.check2.md.
+Reversible: yes
 
 ### 2026-12-16  studioapuri  LESSON
 What: Owner's stream PC has an RTX 2070 Super (8 GB). Local human-looking avatar while gaming is ruled out for the owner: MuseTalk via LiveTalking is measured at 42 fps alone on an RTX 3080 Ti (25 fps needed), the 2070 Super is weaker, and 8 GB VRAM is shared with the game and speech recognition (3-4 GB). Product must run in the cloud if built.

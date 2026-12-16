@@ -7,7 +7,7 @@ Päivä: 2026-12-16. Kierros 2 (korjaus tarkistajan raportin mukaan). Hintoja ja
 - Reaaliaikainen puhuva avatar on mahdollinen kahdella tavalla: avoin malli (LiveTalking + MuseTalk) omalla tai vuokratulla GPU:lla, tai valmis palvelu. Yksikään lähde ei näytä, että kumpikaan toimii reaaliajassa suomen kielellä.
 - Pelkkä avatar per 3 h striimi (180 min): HeyGen 540,00 USD (hakutulos). Tavus 46,80 - 63,00 USD (trackerit, hakutulos). D-ID 63,00 USD API Scale -hinnalla (hakutulos). Simli 249 USD/kk Scale-paketti, jolla 20 striimiä mahtuu (hakutulos). Avoimen mallin GPU-vuokra 0,90 - 3,02 USD per 3 h (hakutulos).
 - Koko ketju (avatar, puheentunnistus, kielimalli, ääni) per 3 h: avoin malli noin 3,01 - 6,91 USD. Simli-ketju noin 2,11 - 3,89 USD per striimi, lisäksi 249 USD kuukaudessa Scale-paketista (Päätelmä, osin hakutulosten ja oletusten varassa, ks. kohta "Koko ketjun hinta").
-- Päätelmä: kustannus ratkaisee, mikä vaihtoehto on järkevä, mutta se ei yksin todista mitään. Yhden striimin hinta on muutama dollari, mutta HeyGen-tasolla 20 striimiä kuukaudessa maksaisi 10 800 USD pelkkä avatar (540 x 20, Päätelmä).
+- Päätelmä: kustannus ratkaisee, mikä vaihtoehto on järkevä, mutta se ei yksin todista mitään. Yhden striimin hinta on muutama dollari vain avoimella mallilla (3,01 - 6,91 USD) ja Simlillä ilman kuukausimaksua (2,11 - 3,89 USD). Pelkkä avatar maksaa Tavusilla tai D-ID:llä 46,80 - 81,00 USD ja HeyGenillä 540 USD per striimi; HeyGenillä 20 striimiä kuukaudessa olisi 10 800 USD (540 x 20, Päätelmä). (Liidin korjaus tarkistuksen kohdan A mukaan, ei uudelleentarkistettu.)
 - Suomalaisia lähteitä ei löytynyt yhteenkään vaihtoehtoon. Suomen huuliliikettä ei ole testattu missään lähteessä.
 - EU:n AI-säädöksen tärkein velvoite tässä on artikla 50(1): ihmisille on kerrottava, että he ovat tekemisissä tekoälyjärjestelmän kanssa. Ajoitus on "viimeistään ensimmäisessä vuorovaikutuksessa tai altistuksessa" (tekstin tarkka sanamuoto ei avautunut, ks. Osa D).
 
@@ -120,7 +120,7 @@ Simli renderöi kasvon. Puheentunnistus, kielimalli ja ääni maksetaan erikseen
 - Marginaali 1,62 USD per striimi (0,009 x 180) on vain vertailu. Päätelmä: se ei ole laskutustapa, jos kuukausimaksu on jo maksettu.
 - Päätelmä: Simlin per-striimi-luku on marginaali. Todellinen hinta on kuukausimaksu, joka on kiinteä, eli kannattaa vertailla 249 USD/kk pakettia ja 10 USD/kk pakettia aina kuukausitasolla.
 
-Vertailu: avoin malli on halvempi per striimi, mutta vaatii GPU:n ylläpitoa, asennusta ja mitattua reaaliaikaisuutta. Simli on kalliimpi kuukausitasolla, jos striimejä on vähän (Hobby 5 striimiin asti). Päätelmä: avoin malli on edullisempi, jos GPU on käytettävissä ja reaaliaikaisuus toimii suomella. Simli on kiinteä ja helpompi, mutta ei todistettu.
+Vertailu: avoin malli on halvempi per striimi, mutta vaatii GPU:n ylläpitoa, asennusta ja mitattua reaaliaikaisuutta. Viidellä striimillä kuukaudessa Simli Hobby (20,55 - 29,45 USD) ja avoin malli (15,05 - 34,55 USD) ovat samaa luokkaa, eikä selvää eroa synny; Hobby-tason kaupallisen käytön ehtoja ei ole tarkistettu. (Liidin korjaus tarkistuksen kohdan B mukaan, ei uudelleentarkistettu.) Päätelmä: avoin malli on edullisempi, jos GPU on käytettävissä ja reaaliaikaisuus toimii suomella. Simli on kiinteä ja helpompi, mutta ei todistettu.
 
 Puuttuu: Suomen puheentunnistuksen tarkkuus ja kielituki (ei tarkistettu), äänen laatu suomeksi (ei tarkistettu), viive koko ketjussa (ei mitattu), GPU:n käyttämättömät tunnit, EUR-muunnos ja ALV.
 
