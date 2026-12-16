@@ -4,7 +4,7 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-peli step 3 running: competitor comparison of co-host v1 features and platform chat APIs (work/tuote-peli/3-vertailu.md). Budget after it: 0 worker, 1 checker (budget raised by 1 checker).
+- Open tasks: tuote-peli step 3 done (work/tuote-peli/3-vertailu.md: no competitor shown to talk only in silences or speak Finnish/English; Cohost closest). Last checker running. Budget after it: 0 worker, 0 checker.
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
 - Next step: check 3-vertailu.md with the added checker call, then decision page.
