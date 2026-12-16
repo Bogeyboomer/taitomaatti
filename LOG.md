@@ -7,7 +7,7 @@ The lead keeps this section short and up to date. It is the first thing read at 
 - Open tasks: tuote-peli: decision page work/tuote-peli/paatos-2.md recommends a 0 EUR trial of an existing AI co-host on the owner stream before building. Waiting for owner. Budget left: 1 worker, 0 checker.
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: owner yes/no to the trial and which tool; then one worker call to record and compare the trial.
+- Next step: owner yes to using the last worker call on a competitor feature check of the differentiation draft, plus one extra checker call (budget change).
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  tuote-peli  STATUS
+What: Owner asked how to make our co-host different. Lead's unverified draft: "channel memory" (remembers viewers, in-jokes, bets, stats across streams), talks only in silences, viewers can steer it, Finnish/English mix, post-match comments from official game APIs. Next: check whether competitors already have these.
+Why: work/tuote-peli/3-erottautuminen-luonnos.md. User: "Mieti miten tekisimme omasta erilaisen ja kiinnostavamman".
+Reversible: yes
 
 ### 2026-12-16  tuote-peli  STATUS
 What: Owner's co-host idea checked: FAIL on both gates. Streamlabs (Logitech) released the same idea 9/2025 in Ultra 27 $/mo; ai_licia 4,99 / 9,99 GBP/mo; free Open-LLM-VTuber covers voice and avatar. No user or sales numbers. Cloud running cost 42-152 $/mo per active streamer vs competitor prices 5-27 $/mo. Recommendation: owner trials an existing tool on own stream (0 EUR) before anything is built. Budget used: 2 of 3 worker, 2 of 2 checker.
