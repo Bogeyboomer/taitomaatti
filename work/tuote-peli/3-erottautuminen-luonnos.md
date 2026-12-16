@@ -12,4 +12,6 @@ Ydin: "Kanavan muisti". Apuri muistaa kanavan historian: vakikatsojat, heidän j
 
 Omistajan lisäys: apurin pitää osata lukea chattia (vaatimus, ei erottava tekijä; kilpailijat todennäköisesti lukevat chattia, ei varmistettu). Chat on myös muistin tärkein lähde. Riski: katsoja voi kirjoittaa chattiin tekstiä, jolla yrittää saada apurin sanomaan jotain loukkaavaa ääneen, joten chat suodatetaan ennen kuin apuri reagoi.
 
-Tarkistettavat ennen rakentamista: Twitchin, YouTuben ja Kickin viralliset chat-rajapinnat ja niiden ehdot; onko Streamlabsin agentilla, ai_licialla tai Nexillä katsojamuisti, hiljaisuuslaukaisu, katsojaohjaus ja suomen tuki.
+Omistajan lisäys: monistriimaus (sama lähetys usealle alustalle yhtä aikaa). Apurin ääni kulkee lähetyksen mukana kaikille alustoille. Chatit yhdistetään yhdeksi syötteeksi, ja apuri kertoo vastatessaan, miltä alustalta kysymys tuli. Katsojat muistetaan alustakohtaisina, eikä samaa ihmistä yritetä yhdistää alustojen välillä (tietosuoja). Säännöt noudattavat tiukinta alustaa (esim. Kickin tekoälymerkintä). Mahdollinen erottava tekijä, jos kilpailijat tukevat vain yhtä tai kahta alustaa (ei varmistettu). Avoin: onko TikTok Liven ja Instagram Liven chatille virallista lukurajapintaa; epäviralliset kirjastot olisivat ehtoriski.
+
+Tarkistettavat ennen rakentamista: kilpailijoiden alustatuki ja yhdistetty chat; Twitchin, YouTuben ja Kickin viralliset chat-rajapinnat ja niiden ehdot; onko Streamlabsin agentilla, ai_licialla tai Nexillä katsojamuisti, hiljaisuuslaukaisu, katsojaohjaus ja suomen tuki.
