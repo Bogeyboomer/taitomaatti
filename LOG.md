@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 1d running: step 1 options (work/tuote-5k/1d-vaihtoehdot.md). Owner will do one-time marketplace verification.
+- Open tasks: tuote-5k phase 1d done; decision page work/tuote-5k/paatos-1d.md waiting for the user (card: build one pixel-art pack, 2 worker, 1 checker, 0 EUR).
 - Known: about 10k followers in total, views unknown, the user must not appear in the course.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: on yes, 1d options step (worker), check, terms and demand step, check, decision page.
+- Next step: user's answer to paatos-1d.md.
 
 ## Entries
 
@@ -19,6 +19,16 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  tuote-5k  STATUS
+What: Phase 1d done within budget (2 of 3 worker, 2 checker, 0 EUR). Both files FAIL on round 2 with small errors left unfixed and listed (1d-kierros2.check.md); none change the recommendation. Top 2: itch.io pixel-art asset pack, Gumroad PDF/XLSX template. Recommendation: build one pack here first, owner judges it, only then owner verifies on itch.io; treat it as a demand test (10 sales in 4 weeks), not as 5k.
+Why: work/tuote-5k/paatos-1d.md.
+Reversible: yes
+
+### 2026-12-16  tuote-5k  LESSON
+What: The worker cannot run code, so products made by code (images, files) need a code-running helper or the lead. Ask for the product sample before the owner does any hands-on account step.
+Why: Phase 1d planning.
+Reversible: yes
 
 ### 2026-12-16  tuote-5k  DECISION
 What: Phase 1d card approved: global English digital product on an international marketplace, budget 3 worker, 2 checker, 0 EUR. Owner agreed to do a one-time identity, tax and bank verification on the chosen marketplace. Step 1 (options) started.
