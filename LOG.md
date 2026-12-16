@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-peli step 2 done (work/tuote-peli/2-pelaaja-assistentti.md: Gate A and B not passed as is; Streamlabs, Nexi, ai_licia paid, Open-LLM-VTuber free). Last checker running. Budget left after it: 1 worker, 0 checker.
+- Open tasks: tuote-peli: decision page work/tuote-peli/paatos-2.md recommends a 0 EUR trial of an existing AI co-host on the owner stream before building. Waiting for owner. Budget left: 1 worker, 0 checker.
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: check 2-pelaaja-assistentti.md (last checker), then decision page.
+- Next step: owner yes/no to the trial and which tool; then one worker call to record and compare the trial.
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  tuote-peli  STATUS
+What: Owner's co-host idea checked: FAIL on both gates. Streamlabs (Logitech) released the same idea 9/2025 in Ultra 27 $/mo; ai_licia 4,99 / 9,99 GBP/mo; free Open-LLM-VTuber covers voice and avatar. No user or sales numbers. Cloud running cost 42-152 $/mo per active streamer vs competitor prices 5-27 $/mo. Recommendation: owner trials an existing tool on own stream (0 EUR) before anything is built. Budget used: 2 of 3 worker, 2 of 2 checker.
+Why: work/tuote-peli/paatos-2.md, 2-pelaaja-assistentti.check.md.
+Reversible: yes
 
 ### 2026-12-16  tuote-peli  DECISION
 What: Owner proposed the product: an AI co-host avatar beside the streamer's webcam (male or female, selectable modes such as chat or coach) that keeps the stream talking. Lead started step 2 to test it against both gates, running cost per stream hour and platform rules, within the approved card budget.
