@@ -17,7 +17,7 @@ Cost: Kokeilu 0 €, vie sinulta yhden tilin luomisen (oma valintasi, mikä palv
 
 Reversible: kyllä. Kokeilutilin voi poistaa, eikä mitään ole rakennettu.
 
-Confidence: 0.8 sille, ettei nyt kannata rakentaa myytävää tuotetta (tarkistaja vahvisti molempien ehtojen kaatumisen). 0.6 sille, että kokeilu kannattaa: idea on lähimpänä KYROBOTin ydintä, joten opittu hyödyttää pääproduktia vaikka tästä ei tulisi omaa tuotetta.
+Confidence: 0.8 sille, ettei nyt kannata rakentaa myytävää tuotetta (tarkistaja vahvisti molempien ehtojen kaatumisen). 0.6 sille, että kokeilu kannattaa: idea on lähimpänä KYROBOTin ydintä, joten opittu hyödyttää KYROBOTin päätuotetta vaikka tästä ei tulisi omaa tuotetta.
 
 Open questions:
 - Tarkistajan virheet 1, 2, 4, 5, 6 ja 9 on korjattu tälle sivulle, mutta selvitystiedostoon jäivät korjaamatta (tarkistusbudjetti käytetty).
