@@ -21,6 +21,11 @@ Reversible: yes / no
 ```
 
 ### 2026-12-16  tuote-peli  DECISION
+What: Owner idea added: the co-host placed into the streamer's own studio set (many streamers use a studio background). Lead proposed two forms: transparent-background avatar beside the streamer, or a "second camera" guest view in the same studio style. Proposed a new card to check real-time avatar services and open models (price, latency, transparent output, OBS).
+Why: User: "Ja usealla striimaajall on studiotausta omassa livessä niin meidän avustajan saisi samaan studioon".
+Reversible: yes
+
+### 2026-12-16  tuote-peli  DECISION
 What: Owner proposed the difference: our co-host would be just like any human. Lead split it: human-like behaviour (natural talk, humour, memory, Finnish/English) vs photorealistic human look. Lead's view: behaviour is the stronger difference; a photoreal look raises cost, latency, uncanny-valley and AI disclosure risk (Kick, YouTube, EU AI Act). Asked the owner which one was meant.
 Why: User: "Meidän eroasi siinä että meillä se olisi aivan kuin kuka tahansa ihminen".
 Reversible: yes
