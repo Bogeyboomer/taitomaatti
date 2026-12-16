@@ -4,7 +4,7 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-peli step 2 running: owner proposed "pelaaja-assistentti" (AI co-host avatar next to the streamer webcam, modes, coach). Worker checks competitors, gates, running cost, platform rules (work/tuote-peli/2-pelaaja-assistentti.md). Budget left after it: 1 worker, 1 checker. Marketplace hosts still not in the environment.
+- Open tasks: tuote-peli step 2 done (work/tuote-peli/2-pelaaja-assistentti.md: Gate A and B not passed as is; Streamlabs, Nexi, ai_licia paid, Open-LLM-VTuber free). Last checker running. Budget left after it: 1 worker, 0 checker.
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
 - Next step: check 2-pelaaja-assistentti.md (last checker), then decision page.
