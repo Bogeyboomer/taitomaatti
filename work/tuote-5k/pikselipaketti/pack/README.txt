@@ -21,8 +21,9 @@ HOW TO USE
   so the pixels stay sharp.
 - Edge and corner tiles 09 to 20 join grass to water. Path tiles 21 to 27
   join to each other. Place a shore tile on the side where the water is.
-- Props (30 to 36, 39, 40) have a transparent background. Place them on
+- Props (29 to 36, 39, 40) have a transparent background. Place them on
   grass tiles.
+- The tree is two tiles: put the canopy (34) directly above the trunk (35).
 
 AI DISCLOSURE
 The tile art was drawn by Python code (Pillow). The tile list, the colour

@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 2d running: spec (worker), art by code (lead), check, show to owner. Nothing published, no accounts.
+- Open tasks: tuote-5k phase 2d: pack draft shown to the owner, waiting for the verdict (sellable or not). Nothing published, no account.
 - Known: about 10k followers in total, views unknown, the user must not appear in the course.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: spec in work/tuote-5k/pikselipaketti/spec.md, then draw tiles.
+- Next step: owner's verdict on the pack; if yes, itch.io verification by the owner and the AI tag decision.
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  tuote-5k  STATUS
+What: Phase 2d pack draft done within budget (1 of 2 worker, 1 checker, 0 EUR). 40 tiles 16x16, 15 colours, preview, LICENSE and README drafts, all code checks pass. Checker FAIL on 6 text items, fixed by the lead without a recheck; 4 weak props redrawn. Checker opinion: thin for 10 USD, a few USD more likely. Shown to the owner for a look; nothing published, no account.
+Why: work/tuote-5k/pikselipaketti/ (pack.check.md, lead-notes.md).
+Reversible: yes
 
 ### 2026-12-16  tuote-5k  DECISION
 What: Phase 2d approved: build one pixel-art asset pack here and show it to the owner before any itch.io account step. Budget 2 worker, 1 checker, 0 EUR. Goal is a demand test (10 sales in 4 weeks), not 5 000 EUR/month. Worker writes the spec and texts; the lead runs the code that draws the art (worker cannot run code).

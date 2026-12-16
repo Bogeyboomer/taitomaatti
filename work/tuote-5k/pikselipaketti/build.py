@@ -246,37 +246,35 @@ TILES[29] = ("stone_block", outline(g))
 
 
 def flower(petal, centre):
+    """Three small blossoms on short stems, no outline so they stay light."""
     g = blank()
-    for y in range(9, 15):
-        g[y][7] = 1
-    g[11][6] = 3
-    g[12][8] = 3
-    for x, y in ((7, 5), (6, 6), (8, 6), (6, 7), (8, 7)):
-        g[y][x] = petal
-    g[6][7] = centre
-    g[7][7] = petal
-    g[8][7] = 1
-    return outline(g)
+    for cx, cy, stem in ((4, 7, 5), (10, 5, 6), (8, 10, 4)):
+        for y in range(cy + 1, min(cy + 1 + stem, 15)):
+            g[y][cx] = 1
+        g[cy + 2][cx - 1] = 3
+        for dx, dy in ((0, -1), (-1, 0), (1, 0), (0, 1)):
+            g[cy + dy][cx + dx] = petal
+        g[cy][cx] = centre
+    return g
 
 
 TILES[30] = ("flower_red", flower(13, 14))
 TILES[31] = ("flower_yellow", flower(14, 13))
 
 g = blank()
-for x, top in ((4, 8), (6, 6), (9, 7), (11, 9)):
+for x, top in ((3, 9), (5, 6), (6, 8), (8, 5), (9, 8), (11, 6), (12, 9)):
     for y in range(top, 15):
-        g[y][x] = 1 if y > top + 2 else 3
-    g[top + 1][x + (1 if x < 8 else -1)] = 3
-TILES[32] = ("tall_grass", outline(g))
+        g[y][x] = 3 if y < top + 2 else 1
+TILES[32] = ("tall_grass", g)
 
 g = blank()
 for x, y in disc(7.5, 9, 5.5):
     if y <= 14:
-        g[y][x] = 2
-for x, y in disc(7.5, 9, 5.5):
-    if y >= 12 and y <= 14:
         g[y][x] = 1
-for x, y in ((5, 6), (6, 5), (7, 5), (5, 7), (9, 7)):
+for x, y in disc(6.8, 8, 3.8):
+    if g[y][x] == 1 and y <= 12:
+        g[y][x] = 2
+for x, y in ((5, 6), (6, 5), (7, 5), (5, 7), (9, 7), (10, 8)):
     g[y][x] = 3
 TILES[33] = ("bush", outline(g))
 
