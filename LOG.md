@@ -20,6 +20,11 @@ Why: <one line, with link if any>
 Reversible: yes / no
 ```
 
+### 2026-12-16  tuote-5k  LESSON
+What: Owner asked why anyone would buy assets an AI can make for free. Lead agreed the objection is strong: anything agents make with no scarce input (audience, data, trust, licence) can be made by the buyer's own AI, and itch.io buyers who pay most can filter out AI-tagged assets. A fully agent-made product needs a moat the buyer cannot copy; the owner's audience is the only one found so far, and the owner does not want to appear.
+Why: User: "Miksi kukaan ostaisi näitä jos tekoäly tekee ilmaiseksi".
+Reversible: yes
+
 ### 2026-12-16  tuote-5k  STATUS
 What: Phase 2d pack draft done within budget (1 of 2 worker, 1 checker, 0 EUR). 40 tiles 16x16, 15 colours, preview, LICENSE and README drafts, all code checks pass. Checker FAIL on 6 text items, fixed by the lead without a recheck; 4 weak props redrawn. Checker opinion: thin for 10 USD, a few USD more likely. Shown to the owner for a look; nothing published, no account.
 Why: work/tuote-5k/pikselipaketti/ (pack.check.md, lead-notes.md).
