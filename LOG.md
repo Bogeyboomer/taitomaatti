@@ -20,6 +20,11 @@ Why: <one line, with link if any>
 Reversible: yes / no
 ```
 
+### 2026-12-16  tuote-peli  DECISION
+What: Owner requirement added: the co-host must read chat. Logged as a must-have (likely table stakes), chat also feeds the memory; chat must be filtered against trolls steering the voice.
+Why: User: "Sen pitää myös osata lukea chattia".
+Reversible: yes
+
 ### 2026-12-16  tuote-peli  STATUS
 What: Owner asked how to make our co-host different. Lead's unverified draft: "channel memory" (remembers viewers, in-jokes, bets, stats across streams), talks only in silences, viewers can steer it, Finnish/English mix, post-match comments from official game APIs. Next: check whether competitors already have these.
 Why: work/tuote-peli/3-erottautuminen-luonnos.md. User: "Mieti miten tekisimme omasta erilaisen ja kiinnostavamman".

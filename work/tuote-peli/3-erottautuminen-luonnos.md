@@ -8,6 +8,8 @@ Ydin: "Kanavan muisti". Apuri muistaa kanavan historian: vakikatsojat, heidän j
 2. Puhuu hiljaisuuksissa: aktivoituu vasta kun striimaaja on hiljaa tietyn ajan, ei puhu päälle. Ratkaisee omistajan nimeämän ongelman ja vähentää puhesynteesin kulua.
 3. Katsojat ohjaavat: katsojat voivat kysyä apurilta, äänestää sen moodia tai käyttää kanavapisteitä, jotta se esimerkiksi piikittelee striimaajaa. Myydään striimaajalle katsojien sitouttamisena.
 4. Kaksikielinen: suomen ja englannin sekakieli, myöhemmin muut pienet kielet. Omistajan oma kanava on luonteva ensimmäinen testi.
-5. Pelitieto virallisista rajapinnoista ottelun jälkeen (ei ruudunlukua, ei muistin lukua): kommentoi ottelun tilastot erien välissä.
+6. Pelitieto virallisista rajapinnoista ottelun jälkeen (ei ruudunlukua, ei muistin lukua): kommentoi ottelun tilastot erien välissä.
 
-Tarkistettavat ennen rakentamista: onko Streamlabsin agentilla, ai_licialla tai Nexillä katsojamuisti, hiljaisuuslaukaisu, katsojaohjaus ja suomen tuki.
+Omistajan lisäys: apurin pitää osata lukea chattia (vaatimus, ei erottava tekijä; kilpailijat todennäköisesti lukevat chattia, ei varmistettu). Chat on myös muistin tärkein lähde. Riski: katsoja voi kirjoittaa chattiin tekstiä, jolla yrittää saada apurin sanomaan jotain loukkaavaa ääneen, joten chat suodatetaan ennen kuin apuri reagoi.
+
+Tarkistettavat ennen rakentamista: Twitchin, YouTuben ja Kickin viralliset chat-rajapinnat ja niiden ehdot; onko Streamlabsin agentilla, ai_licialla tai Nexillä katsojamuisti, hiljaisuuslaukaisu, katsojaohjaus ja suomen tuki.
