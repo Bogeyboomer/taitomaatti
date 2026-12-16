@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 1d done; decision page work/tuote-5k/paatos-1d.md waiting for the user (card: build one pixel-art pack, 2 worker, 1 checker, 0 EUR).
+- Open tasks: tuote-5k phase 2d running: spec (worker), art by code (lead), check, show to owner. Nothing published, no accounts.
 - Known: about 10k followers in total, views unknown, the user must not appear in the course.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: user's answer to paatos-1d.md.
+- Next step: spec in work/tuote-5k/pikselipaketti/spec.md, then draw tiles.
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  tuote-5k  DECISION
+What: Phase 2d approved: build one pixel-art asset pack here and show it to the owner before any itch.io account step. Budget 2 worker, 1 checker, 0 EUR. Goal is a demand test (10 sales in 4 weeks), not 5 000 EUR/month. Worker writes the spec and texts; the lead runs the code that draws the art (worker cannot run code).
+Why: User: "Kyllä, tee pikseligrafiikkapaketti".
+Reversible: yes
 
 ### 2026-12-16  tuote-5k  STATUS
 What: Phase 1d done within budget (2 of 3 worker, 2 checker, 0 EUR). Both files FAIL on round 2 with small errors left unfixed and listed (1d-kierros2.check.md); none change the recommendation. Top 2: itch.io pixel-art asset pack, Gumroad PDF/XLSX template. Recommendation: build one pack here first, owner judges it, only then owner verifies on itch.io; treat it as a demand test (10 sales in 4 weeks), not as 5k.
