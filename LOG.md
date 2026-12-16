@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-peli: decision page work/tuote-peli/paatos-2.md recommends a 0 EUR trial of an existing AI co-host on the owner stream before building. Waiting for owner. Budget left: 1 worker, 0 checker.
+- Open tasks: tuote-peli step 3 running: competitor comparison of co-host v1 features and platform chat APIs (work/tuote-peli/3-vertailu.md). Budget after it: 0 worker, 1 checker (budget raised by 1 checker).
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: owner yes to using the last worker call on a competitor feature check of the differentiation draft, plus one extra checker call (budget change).
+- Next step: check 3-vertailu.md with the added checker call, then decision page.
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  tuote-peli  DECISION
+What: Owner approved using the last worker call for a competitor comparison of v1 features (chat, memory, talks in silences, multistream, Finnish/English) and platform chat APIs, and added 1 checker call to the card (budget now 3 worker, 3 checker, 0 EUR).
+Why: User: "Kyllä, tee vertailu ja lisää tarkistus".
+Reversible: yes
 
 ### 2026-12-16  tuote-peli  DECISION
 What: Owner idea added: commentary mode. Lead's view: possible via official game state integrations (some games only) or a vision model on the stream image (any game, costly, seconds of delay); recommend leaving it out of version 1 to keep scope small (v1: chat, memory, talks in silences, multistream).
