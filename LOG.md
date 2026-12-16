@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 1f step 1b running: demand-first search (work/tuote-5k/1f-vaihtoehdot-2.md). Budget left after it: 1 worker, 1 checker.
+- Open tasks: tuote-5k phase 1f waiting on the owner: decision page work/tuote-5k/paatos-1f-2.md recommends not building C1/C2 and asking the audience. Budget left: 1 worker, 0 checker.
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: check 1f-vaihtoehdot-2.md (last checker), then decision page.
+- Next step: owner yes/no on publishing the audience poll (kysely-luonnos.md) on their own channels; then collect answers with the last worker call.
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  tuote-5k  STATUS
+What: Demand-first search checked: FAIL, 11 errors, no candidate's gap survives the free-competitor check (C1 aim trainer: free PUBG sensitivity converters exist and Steam fee breaks 0 EUR; C2 match archive: PUBG Lookup keeps matches free). Recommendation: build neither, run the audience poll. Budget used: 2 of 3 worker, 2 of 2 checker.
+Why: work/tuote-5k/paatos-1f-2.md, 1f-vaihtoehdot-2.check.md.
+Reversible: yes
 
 ### 2026-12-16  tuote-5k  DECISION
 What: Owner said the search got stuck on clipping and may be looking in the wrong places. Lead agreed: the 1f brief was anchored on clip saving. Started a demand-first search (step 1b, worker 2 of 3 in the 1f budget) in gamer marketplaces (Overwolf, Steam tools, Twitch Extensions, Discord apps, mod sites), player request threads and official game APIs (e.g. PUBG developer API). Audience question stays available as a parallel option.
