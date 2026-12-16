@@ -21,6 +21,11 @@ Reversible: yes / no
 ```
 
 ### 2026-12-16  studioapuri  STATUS
+What: Owner streams with OBS. Streamlabs agent needs Streamlabs Desktop, so the 0 EUR test means installing it for one evening, or trying ai_licia (free trial for 3 streams per one listing; OBS use not verified). Also a point for our idea: the Streamlabs agent does not serve OBS users.
+Why: User: "Minulla on obs".
+Reversible: yes
+
+### 2026-12-16  studioapuri  STATUS
 What: Comparison checked twice; arithmetic verified. Cheapest legal option (LiveTalking + MuseTalk on rented GPU) 3,01-6,91 USD per 3 h stream, 60-138 USD per 20-stream month; HeyGen 540 USD per stream. Real-time on rented GPU and Finnish lip sync unproven; owner PC (RTX 2070 Super) cannot run it. Recommendation: do not build the video avatar now; a voice-only human-like co-host (about 2-4 USD per stream) is the fallback. Lead fixed two wording errors after the last check (not rechecked).
 Why: work/studioapuri/paatos-1.md, 1-vertailu.check.md, 1-vertailu.check2.md.
 Reversible: yes
