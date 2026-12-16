@@ -20,6 +20,11 @@ Why: <one line, with link if any>
 Reversible: yes / no
 ```
 
+### 2026-12-16  tuote-peli  LESSON
+What: Every candidate on any page to the owner starts with a concrete description: what the buyer gets, what it does on screen, an example of an existing product like it, price and where it is sold. No labels like "C1" or "Overwolf app" without that.
+Why: User: "Minua nyt häiritsee se että puhut tuotteista mutta et koskaan kerro mistä tuotteesta on kyse".
+Reversible: yes
+
 ### 2026-12-16  tuote-peli  STATUS
 What: Step 1 (wide search) checked: FAIL. No candidate passes both gates; the two conditional ones are not real products (Overwolf app without a function, tabletop RPG tool). Eight rejected to free tools. Recommendation: build nothing yet, open read access to marketplace hosts, then one targeted worker call. Budget used: 1 of 3 worker, 1 of 2 checker.
 Why: work/tuote-peli/paatos-1.md, 1-vaihtoehdot.check.md.
