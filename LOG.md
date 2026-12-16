@@ -4,7 +4,7 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: studioapuri step 1 done (work/studioapuri/1-vertailu.md). Checker 1 of 2 running. Budget after it: 1 worker, 1 checker. tuote-peli closed; Streamlabs test suggestion still open.
+- Open tasks: studioapuri: fix round done (full chain 3,01-6,91 USD per 3 h stream, 60-138 USD per 20-stream month for open model on rented GPU). Last checker running. Owner asked whether the gaming PC can run it locally; lead said probably not, asked GPU model and multistream method.
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
 - Next step: check 1-vertailu.md, one fix round if needed, then decision page.
