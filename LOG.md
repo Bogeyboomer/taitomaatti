@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-5k phase 1f closed (C1/C2 not built). Owner dropped the 5k EUR/month target and the PUBG focus. New card for a game-agnostic gamer product proposed, waiting for yes.
+- Open tasks: tuote-peli step 1 running: wide search for game-agnostic gamer products with paid demand and no free equivalent (work/tuote-peli/1-vaihtoehdot.md). Budget left after it: 2 worker, 2 checker, 0 EUR.
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: owner yes to the new card (goal, done when, budget). Audience poll (kysely-luonnos.md) still unanswered.
+- Next step: check 1-vaihtoehdot.md, one fix round if needed, then decision page. Audience poll (kysely-luonnos.md) still unanswered.
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  tuote-peli  DECISION
+What: Card approved. Goal: a digital KYROBOT-branded product for gamers, not tied to one game, with evidence of paid demand and no free tool doing the same; target is first paying buyers, no monthly sum. Done when: decision page with 1-2 candidates, each with a linked paid signal and a documented free-competitor search, checked. Budget: 3 worker, 2 checker, 0 EUR. Replaces tuote-5k.
+Why: User: "Kyllä, hyväksyn kortin".
+Reversible: yes
 
 ### 2026-12-16  tuote-5k  DECISION
 What: Owner dropped the 5 000 EUR/month target and said the search fixated on PUBG although gamers play many games. Lead agreed: the briefs were anchored twice (clipping, then PUBG) because the owner streams PUBG, which only says where the ads run, not what the buyers play. Phase 1f closed; new game-agnostic card proposed.
