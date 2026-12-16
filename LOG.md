@@ -20,6 +20,11 @@ Why: <one line, with link if any>
 Reversible: yes / no
 ```
 
+### 2026-12-16  tuote-peli  DECISION
+What: Owner proposed the difference: our co-host would be just like any human. Lead split it: human-like behaviour (natural talk, humour, memory, Finnish/English) vs photorealistic human look. Lead's view: behaviour is the stronger difference; a photoreal look raises cost, latency, uncanny-valley and AI disclosure risk (Kick, YouTube, EU AI Act). Asked the owner which one was meant.
+Why: User: "Meidän eroasi siinä että meillä se olisi aivan kuin kuka tahansa ihminen".
+Reversible: yes
+
 ### 2026-12-16  tuote-peli  STATUS
 What: Step 3 comparison checked: FAIL. Streamlabs markets talking "when the stream is a little quiet"; ai_licia claims long-term viewer memory. Remaining unverified differences: Finnish/English mixed speech, and an AI voice over merged Twitch/YouTube/Kick chat that works in OBS. Recommendation: owner tests Streamlabs co-host for one evening (0 EUR) before any prototype. Card budget spent.
 Why: work/tuote-peli/paatos-3.md, 3-vertailu.check.md.
