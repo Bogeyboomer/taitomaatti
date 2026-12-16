@@ -21,6 +21,11 @@ Reversible: yes / no
 ```
 
 ### 2026-12-16  tuote-peli  DECISION
+What: Owner idea added: commentary mode. Lead's view: possible via official game state integrations (some games only) or a vision model on the stream image (any game, costly, seconds of delay); recommend leaving it out of version 1 to keep scope small (v1: chat, memory, talks in silences, multistream).
+Why: User: "Se voisi myös osata selostaa".
+Reversible: yes
+
+### 2026-12-16  tuote-peli  DECISION
 What: Owner requirement added: works when multistreaming. Voice goes out with the one stream; chats from all platforms merged, replies name the platform; viewers remembered per platform only; rules follow the strictest platform. Open: official chat read access for TikTok Live and Instagram Live.
 Why: User: "Miten kun striimaan useampaan kanavaan samanaikaisesti".
 Reversible: yes
