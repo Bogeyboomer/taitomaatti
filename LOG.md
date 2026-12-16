@@ -4,10 +4,10 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-peli budget spent (3 worker, 3 checker). Decision page work/tuote-peli/paatos-3.md: difference vs competitors thin; recommends a 0 EUR one-evening test of the Streamlabs co-host in Finnish/English on the owner stream. A prototype needs a new card.
+- Open tasks: studioapuri step 1 running: real-time human-looking avatar options, price, latency, OBS output, licences (work/studioapuri/1-vertailu.md). Budget after it: 1 worker, 2 checker. tuote-peli closed with budget spent; Streamlabs test suggestion still open.
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
-- Next step: owner yes/no to the Streamlabs test; record the result; then new card for a prototype if a gap is shown.
+- Next step: check 1-vertailu.md, one fix round if needed, then decision page.
 
 ## Entries
 
@@ -19,6 +19,11 @@ What: <one or two lines>
 Why: <one line, with link if any>
 Reversible: yes / no
 ```
+
+### 2026-12-16  studioapuri  DECISION
+What: Card approved. Goal: find out whether a human-looking co-host avatar can be produced in real time for a live stream profitably (paid avatar services and free open models; price per minute, latency, transparent output, OBS). Done when: checked comparison table and decision page with the cost of one 3-hour stream per option. Budget: 2 worker, 2 checker, 0 EUR.
+Why: User: "Kyllä, hyväksyn kortin".
+Reversible: yes
 
 ### 2026-12-16  tuote-peli  DECISION
 What: Owner idea added: the co-host placed into the streamer's own studio set (many streamers use a studio background). Lead proposed two forms: transparent-background avatar beside the streamer, or a "second camera" guest view in the same studio style. Proposed a new card to check real-time avatar services and open models (price, latency, transparent output, OBS).
