@@ -4,7 +4,7 @@
 
 The lead keeps this section short and up to date. It is the first thing read at the start of a session.
 
-- Open tasks: tuote-peli step 1 checked: FAIL, no candidate passes (work/tuote-peli/paatos-1.md). Waiting for owner yes to opening marketplace hosts. Budget left: 2 worker, 1 checker.
+- Open tasks: tuote-peli step 2 on hold: owner says hosts were added, but neither environment lists them and the proxy still blocks Steam, itch.io, top.gg, Overwolf; update_environment rejected twice by the service. Budget left: 2 worker, 1 checker.
 - Known: about 10k followers in total, views unknown. Audience is on the owner's own streams (Twitch, YouTube, Kick, Instagram, TikTok; Finnish and English mix), mainly PUBG gameplay; ads allowed there if the product relates to gaming. The owner does not appear in the product itself.
 - Waiting on the user: yes/no to allowing network hosts and to free Canva and CapCut test accounts (and which email); seller contact details; delivery method. Not answered yet, so lessons stay untested in the tools.
 - Next step: if hosts allowed, one worker on Discord bot premium tiers and cross-game Overwolf apps reading real pages. Audience poll (kysely-luonnos.md) still unanswered.
